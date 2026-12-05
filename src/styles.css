@@ -72,7 +72,7 @@ body {
   flex-direction: column;
   max-width: 86rem;
   margin: 0 auto;
-  padding: clamp(2.25rem, 6vw, 4.25rem) var(--gutter) 2.5rem;
+  padding: clamp(3rem, 6vw, 4.25rem) var(--gutter) 2.5rem;
 }
 
 .lang {
@@ -82,7 +82,8 @@ body {
   z-index: 2;
   display: flex;
   align-items: center;
-  height: clamp(2.25rem, 6vw, 4.25rem);
+  height: 2.75rem;
+  min-height: 44px;
   margin: 0;
   color: var(--ink-muted);
   font-family: var(--serif);
@@ -197,14 +198,6 @@ body {
   line-height: 1.45;
 }
 
-.masthead__lede {
-  margin: 0 0 0.5rem;
-  color: var(--ink-soft);
-  font-family: var(--serif);
-  font-size: 1.0625rem;
-  font-style: italic;
-}
-
 .masthead__copy {
   min-width: 0;
 }
@@ -219,27 +212,23 @@ body {
   column-gap: 1.5rem;
 }
 
-/* Each figure is a slip of paper lying flush with the page. Its padding is
-   paid back by an equal negative margin, so at rest the text sits exactly
-   where it did; only the plate behind it (::before) can surface. */
+/* Each figure sits flush with the page, not as a clickable control.
+   Under a fine pointer only a quiet top hairline and darker ink respond. */
 .masthead__scale-item {
   position: relative;
-  isolation: isolate;
   align-self: start;
   justify-self: start;
   min-width: 0;
-  margin: -0.55rem -0.7rem -0.6rem;
-  padding: 0.55rem 0.7rem 0.6rem;
+  padding-top: 0.35rem;
 }
 
 .masthead__scale-item::before {
   position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-top: 1px solid rgba(110, 31, 39, 0.32);
-  border-radius: 1px;
-  background: linear-gradient(180deg, var(--paper-card-a), var(--paper-card-b));
-  box-shadow: var(--lift);
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: rgba(110, 31, 39, 0.35);
   opacity: 0;
   content: '';
   pointer-events: none;
@@ -315,11 +304,9 @@ body {
   }
 }
 
-/* The figure surfaces under a fine pointer: the plate lifts out of the page,
-   the value darkens to full ink, the exponent (the whole comparison) takes
-   the accent, and the mark makes its one small gesture. Touch screens keep
-   the resting state, which is complete on its own; there is nothing here to
-   press, so the figures take no tab stop either. */
+/* Under a fine pointer the figure takes a quiet static highlight — a fine rule
+   and darker ink, without lifting or casting a card shadow — since there is
+   nothing here to press. */
 @media (hover: hover) and (pointer: fine) {
   .masthead__scale-item:hover::before {
     opacity: 1;
@@ -519,23 +506,24 @@ body {
 
 /* Wall -------------------------------------------------------------------- */
 
-.shell:has(.wall) {
-  padding-top: 1.5rem;
-}
-
-@media (min-width: 62em) {
-  .shell:has(.wall) {
-    padding-top: 2.5rem;
-  }
-}
-
+.shell:has(.wall),
 .shell:has(.book--spread) {
-  padding-top: 1.5rem;
+  padding-top: 3rem;
 }
 
-@media (min-width: 47.5em) {
+@media (max-width: 47.499em) {
+  .shell,
+  .shell:has(.wall),
   .shell:has(.book--spread) {
-    padding-top: 3rem;
+    padding-top: 0.35rem;
+  }
+
+  .lang {
+    position: static;
+    height: auto;
+    min-height: 44px;
+    justify-content: flex-end;
+    margin-bottom: 0.35rem;
   }
 }
 
@@ -1031,6 +1019,67 @@ body {
   margin-top: 0.75rem;
 }
 
+/* Ephemeral provenance slip (A2): quiet verso marginalia, never a banner. */
+.book__remission {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-muted);
+  font-family: var(--serif);
+  font-size: 0.875rem;
+  line-height: 1.48;
+}
+
+.book__remission--crossing {
+  padding-left: 0.75rem;
+  border-left: 1px solid rgba(110, 31, 39, 0.32);
+}
+
+.book__remission-note {
+  margin: 0;
+  font-style: italic;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.book__remission-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 44px;
+  margin-top: 0.2rem;
+  padding: 0.35rem 0;
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 0.875rem;
+  font-style: normal;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition:
+    color var(--motion-fast) var(--motion-ease),
+    text-decoration-color var(--motion-fast) var(--motion-ease);
+}
+
+.book__remission-back .backlink__arrow {
+  flex: none;
+  margin-right: 0;
+}
+
+.book__remission-back:hover {
+  color: var(--oxblood);
+  text-decoration-color: var(--oxblood);
+}
+
+.book__remission-back:focus-visible {
+  color: var(--oxblood);
+  text-decoration-color: var(--oxblood);
+  outline: 2px solid var(--oxblood);
+  outline-offset: 3px;
+}
+
 .book--spread .book__header {
   display: flex;
   align-items: flex-start;
@@ -1068,7 +1117,28 @@ body {
   display: none;
 }
 
+.book--spread .book__shelf {
+  margin-top: 2rem;
+  scroll-margin-top: 1.5rem;
+}
+
 @media screen and (width < 47.5em) {
+  .book--spread .spread__recto {
+    margin-top: 1.25rem;
+  }
+
+  .book--spread .spread__verso {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .book--spread .book__shelf {
+    margin-top: 2.25rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--rule);
+  }
+
   .book--spread .book__header {
     align-items: center;
     justify-content: flex-start;
@@ -1077,7 +1147,10 @@ body {
 
   .book--spread .book__title {
     flex: 0 1 auto;
-    overflow-wrap: anywhere;
+    font-size: clamp(1.75rem, 6.8vw, 2.25rem);
+    overflow-wrap: break-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
   }
 
   .book--spread .book__header-motif {
@@ -1140,8 +1213,8 @@ body {
     grid-template-areas:
       "back back back"
       "details gutter story"
-      "nearby nearby nearby"
       "shelf shelf shelf"
+      "nearby nearby nearby"
       "walk walk walk"
       "actions actions actions";
   }
@@ -1179,6 +1252,7 @@ body {
 
   .book--spread > .book__shelf {
     grid-area: shelf;
+    margin-top: 2.5rem;
   }
 
   .book--spread > .shelfwalk {
@@ -1248,12 +1322,8 @@ body {
 
   .book--spread > .book__shelf {
     align-self: start;
+    margin-top: 2rem;
   }
-}
-
-.book--spread .book__shelf {
-  margin-top: 2rem;
-  scroll-margin-top: 1.5rem;
 }
 
 /* Compact shelf locator ---------------------------------------------------- */
@@ -1337,6 +1407,7 @@ body {
 .shelf-locator__key {
   display: flex;
   align-items: flex-start;
+  gap: 0.5rem;
   width: 100%;
   min-width: 0;
   min-height: 1.375rem;
@@ -1352,7 +1423,6 @@ body {
   box-sizing: border-box;
   width: 5px;
   height: 22px;
-  margin-right: 0.35rem;
 }
 
 .shelf-locator__key-label {
@@ -1370,19 +1440,6 @@ body {
   background: none;
   opacity: 0.55;
 }
-
-.shelf-locator__action {
-  display: flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 0.35rem;
-  color: var(--oxblood);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
 
 .shelf--embedded {
   max-width: none;
@@ -1424,7 +1481,8 @@ body {
 
 .book--spread .shelf--embedded .shelf__link,
 .book--spread .shelf--embedded .shelf__row {
-  min-height: 2rem;
+  align-items: center;
+  min-height: 44px;
   padding: 0.35rem 0;
 }
 
@@ -1455,7 +1513,7 @@ body {
   .book--spread .shelf--embedded .shelf__link,
   .book--spread .shelf--embedded .shelf__row {
     min-width: 0;
-    min-height: 1.875rem;
+    min-height: 44px;
     gap: 0.15rem;
     padding: 0.3rem 0;
   }
@@ -1563,6 +1621,7 @@ body {
 .nearby__difference {
   grid-column: 1;
   grid-row: 1;
+  max-width: 60ch;
   font-family: var(--serif);
   font-size: 1.25rem;
   line-height: 1.4;
@@ -1928,6 +1987,10 @@ body {
 }
 
 .shelf--page .shelf__legible-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.25rem 0;
   color: var(--oxblood);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -2219,25 +2282,34 @@ body {
 }
 
 .support {
-  margin: 0.55rem 0 0;
+  margin: 0.25rem 0 0;
   color: var(--ink-soft);
 }
 
 .support__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+  transition: color var(--motion-fast) var(--motion-ease);
 }
 
 .support__link:is(:hover, :focus-visible) {
   color: var(--oxblood);
 }
 
+.support__link:focus-visible {
+  outline: 2px solid var(--oxblood);
+  outline-offset: 3px;
+}
+
 .homage {
   max-width: 44rem;
   margin: 0 0 0.75rem;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
   font-size: 0.75rem;
   line-height: 1.5;
 }
@@ -2340,16 +2412,16 @@ body {
     animation: index-reveal 620ms var(--motion-ease) 120ms backwards;
   }
 
-  .main:not([data-view-transition]) .wall__cell,
+  :root:not(.js-cinematic) .main:not([data-view-transition]) .wall__cell,
   .main:not([data-view-transition]) .book--spread .passage {
     animation: ink-settle var(--motion-settle) var(--motion-ease) backwards;
   }
 
-  .main:not([data-view-transition]) .wall__cell:nth-child(3n + 2) {
+  :root:not(.js-cinematic) .main:not([data-view-transition]) .wall__cell:nth-child(3n + 2) {
     animation-delay: 55ms;
   }
 
-  .main:not([data-view-transition]) .wall__cell:nth-child(3n) {
+  :root:not(.js-cinematic) .main:not([data-view-transition]) .wall__cell:nth-child(3n) {
     animation-delay: 110ms;
   }
 
@@ -2377,21 +2449,12 @@ body {
     transition: transform var(--motion-fast) var(--motion-ease);
   }
 
-  .masthead__scale-item {
-    transition: translate var(--motion-view) var(--motion-ease);
-  }
-
   .masthead__scale-item::before {
     transition: opacity var(--motion-view) var(--motion-ease);
   }
 
   :is(.masthead__scale-value, .masthead__scale-exponent, .masthead__motif) {
     transition: color var(--motion-view) var(--motion-ease);
-  }
-
-  :is(.masthead__motif-spine, .masthead__motif-ring) {
-    transition: translate var(--motion-settle) var(--motion-ease),
-      rotate var(--motion-settle) var(--motion-ease);
   }
 
   /* Once, as the figures first settle: the spine is drawn a hair out and
@@ -2405,21 +2468,7 @@ body {
     animation: ring-turn 1400ms var(--motion-ease) 1000ms both;
   }
 
-  @media (hover: hover) and (pointer: fine) {
-    .masthead__scale-item:hover {
-      translate: 0 -3px;
-    }
-
-    .masthead__scale-item:hover .masthead__motif-spine {
-      translate: 0 -1.4px;
-    }
-
-    .masthead__scale-item:hover .masthead__motif-ring {
-      rotate: -8deg;
-    }
-  }
-
-  :is(.backlink, .action, .shelfwalk__link):focus-visible .backlink__arrow {
+  :is(.backlink, .action, .shelfwalk__link, .book__remission-back):focus-visible .backlink__arrow {
     transform: translateX(-2px);
   }
 
@@ -2428,7 +2477,7 @@ body {
   }
 
   @media (hover: hover) and (pointer: fine) {
-    :is(.backlink, .action, .shelfwalk__link):hover .backlink__arrow {
+    :is(.backlink, .action, .shelfwalk__link, .book__remission-back):hover .backlink__arrow {
       transform: translateX(-2px);
     }
 
@@ -2732,7 +2781,7 @@ body {
 /* Drop cap: the passage opens like a printed folio. */
 .js-cinematic .book--spread .passage > p:not(.passage__stamp):first-of-type::first-letter {
   float: left;
-  padding-right: 0.12em;
+  padding-right: 0.04em;
   font-size: 3.4em;
   line-height: 0.86;
   color: var(--oxblood);
@@ -2926,6 +2975,15 @@ body {
     scroll-behavior: auto !important;
   }
 
+  .js-cinematic .wall__cell,
+  .js-cinematic .book--spread .aftertaste,
+  .js-cinematic .nearby--cinematic .nearby__item,
+  .js-cinematic .shelf__item {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+
   .card:hover .card__arrow,
   .card:focus-visible .card__arrow {
     transform: none;
@@ -2994,6 +3052,7 @@ body {
   .book--spread .found,
   .book--spread .shelf-locator,
   .book--spread .already-here,
+  .book__remission,
   .consulted__candle,
   .nearby__open,
   .nearby__previous,
@@ -3018,6 +3077,8 @@ body {
 
   /* What waits on screen to be scrolled into view is already on the sheet. */
   [data-book-entrance],
+  .js-cinematic .wall__cell,
+  .js-cinematic .shelf__item,
   .js-cinematic .book--spread .passage > p,
   .js-cinematic .book--spread .aftertaste,
   .js-cinematic .nearby--cinematic .nearby__item {
@@ -3235,6 +3296,7 @@ body {
 
   .nearby__difference {
     order: 2;
+    max-width: none;
     font-size: 8.5pt;
     line-height: 1.4;
   }
