@@ -44,7 +44,7 @@
       "title": "The Exact Time",
       "passage": [
         "The book records your arrival with absurd precision: the exact second, the length of the pregnancy, the temperature in the room, the light across every surface, the people present and the positions of their bodies.",
-        "It preserves how you were positioned, which part of you appeared first and how long it took you to draw breath.",
+        "It records how you lay, which part of you appeared first and how long it took you to draw breath.",
         "Change one degree, one gesture or a fraction of a second and another birth occurs."
       ],
       "aftertaste": "Even the air in your first breath has been measured.",
@@ -71,15 +71,15 @@
         "No one notices. The doctor does not change position. Your mother breathes the same way. Outside, the same cars move through the same rain.",
         "Throughout your life, everything happens exactly the same, at the same times. Only your age runs four seconds behind. You die at the same instant."
       ],
-      "aftertaste": "Four seconds were never a delay.",
+      "aftertaste": "Four seconds was never a delay.",
       "neighbors": [
         {
           "targetBookId": "b0007",
-          "difference": "The birth occurs in your exact circumstances."
+          "difference": "Those four seconds vanish: your birth occurs at its exact second."
         },
         {
           "targetBookId": "b0019",
-          "difference": "The place, date and every other possible circumstance of birth change."
+          "difference": "Not just four seconds change, but the place, date and every circumstance of birth."
         }
       ]
     },
@@ -92,18 +92,18 @@
       "title": "Every Room",
       "passage": [
         "There are books in which you are born in every hospital, house, vehicle, shelter and open space where your birth could have taken place. Others change the country, the weather or the people present.",
-        "Then come every date, every length of pregnancy and every body you could have been born with. Each birth requires a complete life to follow it.",
+        "Then comes every date, every length of pregnancy and every body you could have been born with. Each birth requires a complete life to follow it.",
         "In each of those places, you are born only once."
       ],
       "aftertaste": "Yours is one of those rooms.",
       "neighbors": [
         {
           "targetBookId": "b0007",
-          "difference": "The birth occurs in your exact circumstances."
+          "difference": "All other rooms and dates fall away: only your exact birth remains."
         },
         {
           "targetBookId": "b0022",
-          "difference": "You are born four seconds later and nothing else changes."
+          "difference": "Every circumstance returns to yours, except that you are born four seconds later."
         }
       ]
     },
@@ -147,11 +147,11 @@
       "neighbors": [
         {
           "targetBookId": "b0003",
-          "difference": "The childhood matches the one you remember exactly."
+          "difference": "You reach this same afternoon from the childhood you actually remember."
         },
         {
           "targetBookId": "b0018",
-          "difference": "A different desk leads to an unrecognisable person."
+          "difference": "Instead of another childhood converging here, one shifted desk splits your childhood away from you."
         }
       ]
     },
@@ -172,11 +172,11 @@
       "neighbors": [
         {
           "targetBookId": "b0003",
-          "difference": "The childhood matches the one you remember exactly."
+          "difference": "You keep your seat by the window, and your childhood matches the one you remember."
         },
         {
           "targetBookId": "b0016",
-          "difference": "Another childhood converges on this same afternoon."
+          "difference": "The whole childhood changes instead of one desk, yet still arrives at this same afternoon."
         }
       ]
     },
@@ -220,11 +220,11 @@
       "neighbors": [
         {
           "targetBookId": "b0031",
-          "difference": "The life unfolds in your first language."
+          "difference": "You speak only in your first language, with every word and lapse it brings."
         },
         {
           "targetBookId": "b0033",
-          "difference": "All the languages you could understand are combined."
+          "difference": "Instead of one sentence translated across languages, all the languages you could understand combine across whole lives."
         }
       ]
     },
@@ -236,18 +236,18 @@
       "headline": "EVERYTHING YOU COULD UNDERSTAND",
       "title": "Everything You Could Understand",
       "passage": [
-        "One shelf contains the lives in which you speak one language; the next, two; then come all the possible combinations.",
+        "There are books in which you speak one language, others in which you speak two, and others for every possible combination.",
         "In some books, you argue with your family in one language and work in another. In others, you think, count, insult, love and die using different words. Every language combines with every country, education, profession and relationship."
       ],
       "aftertaste": "You can understand a word without recognising the life in which you use it.",
       "neighbors": [
         {
           "targetBookId": "b0031",
-          "difference": "The life unfolds in your first language."
+          "difference": "The combinations collapse back to the single language you learned first."
         },
         {
           "targetBookId": "b0032",
-          "difference": "The same declaration is spoken in another language."
+          "difference": "Only one declaration moves from language to language, carrying a different childhood each time."
         }
       ]
     },
@@ -292,11 +292,11 @@
       "neighbors": [
         {
           "targetBookId": "b0006",
-          "difference": "The book preserves the exact sequence of your working days."
+          "difference": "The other careers fall away, leaving the exact sequence of your own working days."
         },
         {
           "targetBookId": "b0009",
-          "difference": "Every job and the order in which you do them change."
+          "difference": "The jobs and their order vary without converging on that evening at eight fifteen."
         }
       ]
     },
@@ -315,11 +315,11 @@
       "neighbors": [
         {
           "targetBookId": "b0006",
-          "difference": "The book preserves the exact sequence of your working days."
+          "difference": "Every other sequence gives way to the working days you have actually lived."
         },
         {
           "targetBookId": "b0002",
-          "difference": "Completely different careers converge at eight fifteen."
+          "difference": "All those unrelated careers still arrive home at the same minute: eight fifteen."
         }
       ]
     },
@@ -363,11 +363,11 @@
       "neighbors": [
         {
           "targetBookId": "b0005",
-          "difference": "You sleep in the exact sequence of rooms you know."
+          "difference": "On that night too, you sleep in your own room."
         },
         {
           "targetBookId": "b0034",
-          "difference": "Every possible home and sequence of addresses changes."
+          "difference": "Not just one night changes: you spend your entire life under other roofs."
         }
       ],
       "crossings": [
@@ -386,18 +386,18 @@
       "title": "All Your Addresses",
       "passage": [
         "There are books for every flat, house, room, city and view you could have.",
-        "Then come the sequences: three moves, none, forty; a childhood in one place and old age in another; decades facing the same window. Changing an address alters the nearby shops, the stairs you use and the faces you meet when you leave.",
+        "Then come the sequences: three moves, none, forty; a childhood in one place and old age in another; decades facing the same window. Changing an address alters the nearby shops, the stairs you use and the faces you meet stepping outside.",
         "In this book you spend your whole life under other roofs: you never enter a single one of the rooms your memory rests on today."
       ],
       "aftertaste": "There, going home means going away from here.",
       "neighbors": [
         {
           "targetBookId": "b0005",
-          "difference": "You sleep in the exact sequence of rooms you know."
+          "difference": "Every address returns to the sequence of rooms you know, including tonight’s."
         },
         {
           "targetBookId": "b0020",
-          "difference": "Only the room for one night changes."
+          "difference": "Almost every roof matches yours; only the room for one night shifts a few metres away."
         }
       ]
     },
@@ -411,7 +411,7 @@
       "title": "Those Who Appear",
       "passage": [
         "This book records whether you have children, how many, with whom and in what order they arrive. It describes their bodies, temperaments, illnesses and words. If you have none, it also records that absence throughout all your years.",
-        "One number on one page determines hundreds of people you know, rooms occupied, meals prepared and dates remembered."
+        "What a single number can name on one page decides the hundreds of people you come to know, rooms occupied, meals prepared and dates remembered."
       ],
       "aftertaste": "Some of those dates will be remembered without you.",
       "neighbors": [
@@ -440,11 +440,11 @@
       "neighbors": [
         {
           "targetBookId": "b0008",
-          "difference": "The exact configuration of children in this life appears."
+          "difference": "Conception does not shift: this life keeps its exact children — or their absence."
         },
         {
           "targetBookId": "b0035",
-          "difference": "Every possible child appears in every order and number."
+          "difference": "Instead of a single shifted instant, every possible child appears in every order and number."
         }
       ]
     },
@@ -456,18 +456,18 @@
       "headline": "THE ABSENT POPULATION",
       "title": "The Absent Population",
       "passage": [
-        "One section of the Library contains all the children you could have with every person, on every date, in every order and number. Some share almost everything; others could not recognise one another.",
+        "The Library holds all the children you could have with every person, on every date, in every order and number. Some share almost everything; others could not recognise one another.",
         "Their lives combine with their friendships, partners, jobs and descendants. None is a draft of another. Each is as real and ordinary as you are."
       ],
       "aftertaste": "You would not even have time to learn their names.",
       "neighbors": [
         {
           "targetBookId": "b0008",
-          "difference": "The exact configuration of children in this life appears."
+          "difference": "Out of every combination, this life keeps its exact children — or their absence."
         },
         {
           "targetBookId": "b0023",
-          "difference": "Conception occurs an instant earlier and another person appears."
+          "difference": "Only a single instant of conception shifts, and one other person appears."
         }
       ]
     },
@@ -511,11 +511,11 @@
       "neighbors": [
         {
           "targetBookId": "b0010",
-          "difference": "The book preserves the exact lives of your parents before you."
+          "difference": "Your parents keep not only their names and bodies, but the exact lives they lived before you."
         },
         {
           "targetBookId": "b0026",
-          "difference": "One or both of the people who are your parents change."
+          "difference": "Not just their choices change: one or both of your parents are different people."
         }
       ]
     },
@@ -527,24 +527,24 @@
       "headline": "OTHER NAMES BEFORE YOURS",
       "title": "Other Names Before Yours",
       "passage": [
-        "Farther away are the books in which one of your parents changes, and then both. People you do not know today are your parents in those books.",
+        "There are books in which one of your parents changes, and others in which both do. People you do not know today are your parents in those books.",
         "In some you keep the name you have now, or the same date of birth; in others those change too."
       ],
       "aftertaste": "Who would you resemble before you could tell faces apart?",
       "neighbors": [
         {
           "targetBookId": "b0010",
-          "difference": "The book preserves the exact lives of your parents before you."
+          "difference": "Those strangers disappear, and the book preserves the exact lives of your parents before you."
         },
         {
           "targetBookId": "b0025",
-          "difference": "The same parents live differently."
+          "difference": "Your parents are the same people you know, though they live differently."
         }
       ],
       "crossings": [
         {
           "targetBookId": "b0059",
-          "difference": "You keep that other body, but are born to the parents you know."
+          "difference": "It is no longer your parents who change, but your body: you are born to the same ones, on the same day, in the same room."
         }
       ]
     },
@@ -589,11 +589,11 @@
       "neighbors": [
         {
           "targetBookId": "b0011",
-          "difference": "The events and memories match those of this life."
+          "difference": "The rest of your memories return, matching both what happened and what you remember here."
         },
         {
           "targetBookId": "b0036",
-          "difference": "Every combination of memory and forgetting changes."
+          "difference": "Instead of leaving a single afternoon, forgetting combines with the same events in every possible way."
         }
       ]
     },
@@ -612,11 +612,11 @@
       "neighbors": [
         {
           "targetBookId": "b0011",
-          "difference": "The events and memories match those of this life."
+          "difference": "The variations narrow back to the exact events and memories of this life."
         },
         {
           "targetBookId": "b0027",
-          "difference": "Only the memory of one childhood afternoon remains."
+          "difference": "Of all those ways of forgetting, only a single childhood afternoon survives into old age."
         }
       ]
     },
@@ -661,17 +661,17 @@
       "neighbors": [
         {
           "targetBookId": "b0012",
-          "difference": "You own the exact sequence of objects from this life."
+          "difference": "The blue paper clip never enters your pocket: your inventory matches this life."
         },
         {
           "targetBookId": "b0037",
-          "difference": "Every object and every sequence of acquisition and loss changes."
+          "difference": "Not just one paper clip changes, but every object and sequence of acquisition and loss."
         }
       ],
       "crossings": [
         {
           "targetBookId": "b0078",
-          "difference": "What you keep for a moment and throw away is not a paper clip but a sentence you never say."
+          "difference": "The sole difference is no longer a paper clip owned for seventeen minutes, but a brief sentence that never forms."
         }
       ]
     },
@@ -683,18 +683,18 @@
       "headline": "ALL YOUR THINGS",
       "title": "All Your Things",
       "passage": [
-        "On one shelf, one object changes at a time. On the next, two; then a hundred; then all of them.",
+        "In some books, one object changes at a time. In others, two; then a hundred; then all of them.",
         "There are lives with rooms full of things and lives in which almost nothing bears your name. Every car combines with every key; every photograph with every home; every garment with every day on which you could wear it. Then come all the sequences of acquisition and loss."
       ],
       "aftertaste": "You can keep the key and lose what it opened.",
       "neighbors": [
         {
           "targetBookId": "b0012",
-          "difference": "You own the exact sequence of objects from this life."
+          "difference": "Every other inventory falls away, leaving the exact sequence of objects from this life."
         },
         {
           "targetBookId": "b0028",
-          "difference": "A blue paper clip belongs to you for seventeen minutes."
+          "difference": "The whole inventory matches yours except for one blue paper clip owned for seventeen minutes."
         }
       ]
     },
@@ -735,15 +735,15 @@
         "You do not stumble. You meet no one. Your destination, your arrival time and the rest of your life remain the same. Only the sole of your foot touches another piece of ground for less than a second.",
         "The change vanishes immediately, but it cannot be erased from the record: your entire life strayed by a handspan."
       ],
-      "aftertaste": "Both patches of ground are close enough to be called here.",
+      "aftertaste": "You would call both patches of ground here.",
       "neighbors": [
         {
           "targetBookId": "b0038",
-          "difference": "Every movement follows the exact route of this life."
+          "difference": "That foot lands where it did here: every movement follows the exact route of this life."
         },
         {
           "targetBookId": "b0040",
-          "difference": "Every route and the people encountered along it change."
+          "difference": "Not one step shifts by a handspan, but every route and every encounter along it changes."
         }
       ]
     },
@@ -763,11 +763,11 @@
       "neighbors": [
         {
           "targetBookId": "b0038",
-          "difference": "Every movement follows the exact route of this life."
+          "difference": "All other crossings vanish, leaving the exact sequence of movements from this life."
         },
         {
           "targetBookId": "b0039",
-          "difference": "A single step lands twenty centimetres to the left."
+          "difference": "Every route and encounter returns to yours; only a single step lands twenty centimetres to the left."
         }
       ]
     },
@@ -780,7 +780,7 @@
       "hook": "your exact life is written from birth to the circumstances of your death.",
       "title": "Yours",
       "passage": [
-        "There is a book containing your exact life. Its first page gives the date, time and place of your birth. Then come every home, every meal, every conversation and every day you have forgotten.",
+        "There is a book containing your exact life. Its first page gives the date, time and place of your birth. Then comes every home, every meal, every conversation and every day you have forgotten.",
         "One page describes how you have come to read these words. The pages after it contain the time you will wake tomorrow, the first object you will touch and the words you will say before leaving.",
         "The final page gives the exact date, time, place and circumstances of your death."
       ],
@@ -860,7 +860,7 @@
       "passage": [
         "There is a book in which you were born into the family living opposite your home. Their parents are your parents. Their children are your siblings.",
         "You grew up in their rooms, ate at their table and learned to speak with their words. The home where you grew up in this life belongs to another family.",
-        "Sometimes you pass on the stairs the people who, here, are your family. You greet them the way neighbours do."
+        "On the stairs, you sometimes pass the people who are your family here. You greet them as neighbours."
       ],
       "aftertaste": "Your family lives opposite.",
       "neighbors": [
@@ -889,7 +889,7 @@
       "neighbors": [
         {
           "targetBookId": "b0044",
-          "difference": "You are born into the family living opposite your home."
+          "difference": "Of all the doors on the street, you are born behind the one opposite your home."
         },
         {
           "targetBookId": "b0046",
@@ -913,7 +913,7 @@
       "neighbors": [
         {
           "targetBookId": "b0044",
-          "difference": "You are born into the family living opposite your home."
+          "difference": "You do not grow up far away, but in the family living directly opposite your home."
         },
         {
           "targetBookId": "b0045",
@@ -986,7 +986,7 @@
       "passage": [
         "These books match throughout your life.",
         "On the last day you walk the same street at the same hour, with the same bag on your shoulder. You wait at the same crossing for the light to change.",
-        "In one book your heart stops as you wait. In another a bus takes you as you cross. In another you step in front of it yourself."
+        "In one book your heart stops as you wait. In another a bus strikes you as you cross. In another you step in front of it yourself."
       ],
       "aftertaste": "The light changes for all three.",
       "neighbors": [
@@ -1033,7 +1033,7 @@
       "headline": "ONE TUESDAY",
       "title": "One Tuesday",
       "passage": [
-        "This book matches the previous one throughout your life except for one morning.",
+        "This book matches the life in which the left sock goes first, except for one morning.",
         "One Tuesday, at forty-six, you put on your right sock first. You do not notice. Nobody sees.",
         "The rest of the book matches again through its final word."
       ],
@@ -1105,18 +1105,18 @@
       "headline": "A LONGER PAUSE",
       "title": "A Longer Pause",
       "passage": [
-        "In this book, you take one additional second to answer a question. Then you say exactly the same thing. The other person waits.",
+        "In this book, you take a second longer to answer a question. Then you say exactly the same thing. The other person waits.",
         "Their interpretation, the conversation that follows and the day stay as they were. Only that silence is longer."
       ],
       "aftertaste": "That second belonged to the one who waited.",
       "neighbors": [
         {
           "targetBookId": "b0053",
-          "difference": "Every word and every silence match exactly."
+          "difference": "That silence returns to its usual length: every word and pause match this life."
         },
         {
           "targetBookId": "b0055",
-          "difference": "Every possible word, pause and conversation changes."
+          "difference": "Not just one silence lengthens, but every word, pause and conversation changes."
         }
       ],
       "crossings": [
@@ -1141,11 +1141,11 @@
       "neighbors": [
         {
           "targetBookId": "b0053",
-          "difference": "Every word and every silence match exactly."
+          "difference": "All other conversations disappear, leaving every word and silence you have actually lived."
         },
         {
           "targetBookId": "b0054",
-          "difference": "One pause lasts a second longer and nothing else changes."
+          "difference": "Everything you say matches this life; only one pause before an answer lasts a second longer."
         }
       ]
     },
@@ -1159,10 +1159,10 @@
       "title": "Your Nights",
       "passage": [
         "There is a book containing every night of your life. It records when you went to bed, which side you slept on, how many times you woke and who breathed nearby.",
-        "It preserves the dreams you remembered and those that vanished before you opened your eyes. For years, its nighttime pages seem to repeat: the same bed, the same darkness, the same motionless body.",
+        "It preserves the dreams you remembered and those that vanished before you opened your eyes. For years, its night-time pages seem to repeat: the same bed, the same darkness, the same motionless body.",
         "But no two nights occupy exactly the same hours or leave you equally tired the next day."
       ],
-      "aftertaste": "Your body did not need you to remember those hours in order to live them.",
+      "aftertaste": "Your body did not need your memory to spend those hours.",
       "neighbors": [
         {
           "targetBookId": "b0057",
@@ -1189,11 +1189,11 @@
       "neighbors": [
         {
           "targetBookId": "b0056",
-          "difference": "Every night matches the one in this life."
+          "difference": "Even on that night you sleep as you did here: every night matches this life."
         },
         {
           "targetBookId": "b0058",
-          "difference": "Every bed, position, interruption and companion changes."
+          "difference": "Not one posture for a single night changes, but every bed, interruption and companion."
         }
       ]
     },
@@ -1212,11 +1212,11 @@
       "neighbors": [
         {
           "targetBookId": "b0056",
-          "difference": "Every night matches the one in this life."
+          "difference": "Every other bed vanishes, leaving the exact nights of this life."
         },
         {
           "targetBookId": "b0057",
-          "difference": "For one night, you sleep facing the other way."
+          "difference": "All your nights match this life except one, when you sleep facing the wall."
         }
       ]
     },
@@ -1314,7 +1314,7 @@
         },
         {
           "targetBookId": "b0064",
-          "difference": "Instead of crossing the territory, you spend your life flying over it between layovers."
+          "difference": "Instead of crossing the territory, you spend your life flying over it between stopovers."
         }
       ]
     },
@@ -1344,7 +1344,7 @@
       "crossings": [
         {
           "targetBookId": "b0049",
-          "difference": "The journey and the wear on your legs stay the same. Only the way you die changes."
+          "difference": "There is no endless road: your whole life matches until the final minute waiting at the light, where only the way you die changes."
         }
       ]
     },
@@ -1353,8 +1353,8 @@
       "rootId": "b0062",
       "kind": "nearby",
       "icon": "flight",
-      "headline": "BETWEEN LAYOVERS",
-      "title": "Between Layovers",
+      "headline": "BETWEEN STOPOVERS",
+      "title": "Between Stopovers",
       "passage": [
         "In another book you spend your life stringing commercial flights together. Every day brings another boarding pass, another carpeted corridor, another gate and another stranger sleeping a few centimetres from your shoulder.",
         "You land, cross a lit terminal without going out into the city, sleep a few hours beside a runway and take off again. Your watch never matches the light coming through the window.",
@@ -1412,11 +1412,11 @@
       "neighbors": [
         {
           "targetBookId": "b0065",
-          "difference": "The life ends at your exact age."
+          "difference": "All other durations fall away, leaving one age measured to the second."
         },
         {
           "targetBookId": "b0067",
-          "difference": "After the final night, you live one more day."
+          "difference": "Instead of every possible duration, the same life continues for just one more day."
         }
       ]
     },
@@ -1428,17 +1428,17 @@
       "headline": "ONE MORE DAY",
       "title": "One More Day",
       "passage": [
-        "Two books describe the same life until your final night. In one, it ends. In another, you wake and live one additional day with nothing exceptional in it: you get up, eat, speak to someone, and wait."
+        "Two books describe the same life until your final night. In one, it ends. In another, you wake and live one more day with nothing exceptional in it: you get up, eat, speak to someone and wait."
       ],
       "aftertaste": "Another day.",
       "neighbors": [
         {
           "targetBookId": "b0065",
-          "difference": "The life ends at your exact age."
+          "difference": "You do not wake for that extra day: the life ends at its exact second."
         },
         {
           "targetBookId": "b0066",
-          "difference": "The life ends at every age and after every possible final day."
+          "difference": "Not just one day is added: the life ends at every age and after every possible final day."
         }
       ]
     },
@@ -1463,7 +1463,7 @@
         },
         {
           "targetBookId": "b0070",
-          "difference": "Completely different people answer to your same name."
+          "difference": "Completely different people answer to your name."
         }
       ]
     },
@@ -1483,11 +1483,11 @@
       "neighbors": [
         {
           "targetBookId": "b0068",
-          "difference": "Your name keeps everything it currently means."
+          "difference": "Your name returns to everything that accompanies it here: body, family, language and memories."
         },
         {
           "targetBookId": "b0070",
-          "difference": "Completely different people answer to your name."
+          "difference": "Not just one other life carries your signature: countless different people answer to your name."
         }
       ],
       "crossings": [
@@ -1505,7 +1505,7 @@
       "headline": "EVERYONE UNDER YOUR NAME",
       "title": "Everyone Under Your Name",
       "passage": [
-        "An entire section repeats your name on its spines. Inside, the bodies, ages, parents, languages, professions, habits and deaths change.",
+        "Books across the Library repeat your name on their spines. Inside, the bodies, ages, parents, languages, professions, habits and deaths change.",
         "Some books retain a single recognisable trait. Others retain none. There are books in which completely different people respond when someone says those same syllables.",
         "Only the spelling would be familiar."
       ],
@@ -1513,11 +1513,11 @@
       "neighbors": [
         {
           "targetBookId": "b0068",
-          "difference": "Your name keeps everything it currently means."
+          "difference": "Those other lives fall away, and your name keeps everything it means here."
         },
         {
           "targetBookId": "b0069",
-          "difference": "The same signature belongs to a completely different life."
+          "difference": "Only one other life carries your name, traced in the exact same signature by another hand."
         }
       ]
     },
@@ -1531,7 +1531,7 @@
       "title": "Only the Gesture Remains",
       "passage": [
         "There is a book in which almost nothing from your present life remains. Another body, another family, another country, another language, another job and another death. You know none of the people who make up your days here.",
-        "Yet at the same age, you make exactly one gesture that you made in this life: you move a chair aside with your hand before sitting down. The position of your fingers, the force and the duration match."
+        "Yet at the same age, you repeat one exact gesture from this life: you move a chair aside with your hand before sitting down. The position of your fingers, the force and the duration match."
       ],
       "aftertaste": "There is a gesture that belongs to neither life.",
       "neighbors": [
@@ -1560,11 +1560,11 @@
       "neighbors": [
         {
           "targetBookId": "b0071",
-          "difference": "Everything changes except one exact gesture."
+          "difference": "What survives between two unrelated lives is not a breakfast, but one exact gesture with a chair."
         },
         {
           "targetBookId": "b0073",
-          "difference": "Everything changes except the final word."
+          "difference": "The shared anchor moves from one breakfast to the final word."
         }
       ]
     },
@@ -1583,11 +1583,11 @@
       "neighbors": [
         {
           "targetBookId": "b0071",
-          "difference": "Everything changes except one exact gesture."
+          "difference": "Instead of the final word, only a single gesture with a chair remains identical."
         },
         {
           "targetBookId": "b0072",
-          "difference": "Two different lives share one exact breakfast."
+          "difference": "What two different lives share is not the final word, but one exact breakfast."
         }
       ]
     },
@@ -1708,11 +1708,11 @@
       "neighbors": [
         {
           "targetBookId": "b0077",
-          "difference": "The visible life matches, but the inner experience changes."
+          "difference": "Not just one unspoken sentence changes: every thought and desire inside your visible life differs."
         },
         {
           "targetBookId": "b0079",
-          "difference": "Every inner interpretation, intention and combination changes."
+          "difference": "Beyond a single missing thought, every inner interpretation and intention combines in all possible ways."
         }
       ]
     },
@@ -1733,11 +1733,11 @@
       "neighbors": [
         {
           "targetBookId": "b0077",
-          "difference": "The visible life matches, but the inner experience changes."
+          "difference": "All those inner combinations narrow to one book where your visible life stays identical and everything felt within it changes."
         },
         {
           "targetBookId": "b0078",
-          "difference": "As you lift a glass, the sentence that would have crossed your mind never forms."
+          "difference": "Almost every thought matches too: only a single sentence never forms as you lift a glass."
         }
       ]
     },
@@ -1873,7 +1873,7 @@
       "title": "Until It Reaches You",
       "passage": [
         "First come the books without words.",
-        "Then those that contain one different letter, two, three. Fragments of words appear, unfinished sentences, readable pages and texts that seem to have been written by someone.",
+        "Then those that contain one different letter, two, three. Fragments of words appear, unfinished sentences, legible pages and texts that seem to have been written by someone.",
         "Among all those combinations there is also a book that describes your life exactly: your birth, these words and the circumstances of your death.",
         "It was not written for you."
       ],
@@ -1895,14 +1895,14 @@
       "kind": "root",
       "icon": "facing",
       "headline": "WRITTEN TWICE",
-      "hook": "your life is written minute by minute, and every page of it also appears in someone else's book.",
+      "hook": "your life is written minute by minute, and every page of it also appears in someone else’s book.",
       "title": "Written Twice",
       "passage": [
         "Your book contains your entire life, minute by minute. None of those pages exists only there.",
-        "The twenty-six years in which you turned on the lamp at dusk are also in the book of the woman who lived opposite, written from the other window. Your mornings on the bus are also in the driver's book. The four seconds in which you crossed a doorway are in the book of a man you would not recognise.",
-        "Only your book contains them one after another."
+        "The twenty-six years in which you turned on the lamp at dusk are also in the book of the woman who lived opposite, written from the other window. Your mornings on the bus are also in the driver’s book. The four seconds in which you crossed a doorway are in the book of a man you would not recognise.",
+        "Only your book holds them unbroken."
       ],
-      "aftertaste": "The others keep you only in fragments, among the years of their own lives.",
+      "aftertaste": "The others keep you in snatches, among their own years.",
       "neighbors": [
         {
           "targetBookId": "b0087",
@@ -1930,11 +1930,11 @@
       "neighbors": [
         {
           "targetBookId": "b0086",
-          "difference": "Your book contains your entire life, written from within."
+          "difference": "You leave her window and return to your own book, where those evenings stand unbroken from within."
         },
         {
           "targetBookId": "b0088",
-          "difference": "The four seconds in which you cross paths appear in both books, each inside the complete life of the other."
+          "difference": "Instead of twenty-six years across the street, you appear for four nameless seconds in a stranger’s lobby."
         }
       ],
       "crossings": [
@@ -1955,15 +1955,15 @@
         "The man who crossed a doorway with you in opposite directions has a book of his own. In it are his childhood by the sea, the night shifts, the daughter he called every Sunday.",
         "And one afternoon, when he was forty-one, in a lobby, a stranger was leaving as he came in. That stranger is you, and you have no name."
       ],
-      "aftertaste": "Each of you occupies four seconds of the other's life.",
+      "aftertaste": "Each of you occupies four seconds of the other’s life.",
       "neighbors": [
         {
           "targetBookId": "b0086",
-          "difference": "Your book contains your entire life, written from within."
+          "difference": "You leave his book for your own, where those four seconds sit inside your complete life."
         },
         {
           "targetBookId": "b0087",
-          "difference": "The same evenings of your life are written from the other window, and the spine carries her name."
+          "difference": "Not four seconds in a lobby, but twenty-six years of your lamp at dusk seen from the window opposite."
         }
       ]
     },
@@ -2008,11 +2008,11 @@
       "neighbors": [
         {
           "targetBookId": "b0089",
-          "difference": "The book contains the life of the person who invented those three pages."
+          "difference": "You return to the book of the child who invented those three pages and forgot them."
         },
         {
           "targetBookId": "b0091",
-          "difference": "Another person writes three pages in their childhood about someone who matches you exactly."
+          "difference": "The roles reverse: another nine-year-old writes three pages about someone who matches you."
         }
       ]
     },
@@ -2032,11 +2032,11 @@
       "neighbors": [
         {
           "targetBookId": "b0089",
-          "difference": "It is you who, at nine, invents someone in three pages."
+          "difference": "At nine, you are the one who invents someone in three pages."
         },
         {
           "targetBookId": "b0090",
-          "difference": "The book contains the complete life of the person who matches the child in those three pages."
+          "difference": "You follow the complete life of the child you invented in those three pages, not the stranger who invented you."
         }
       ],
       "crossings": [

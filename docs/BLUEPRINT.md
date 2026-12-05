@@ -76,8 +76,8 @@ The site entry is the **Wall of Lives**, not a scenario selector, dropdown, or f
 ### The Book View (`BookView.ts`)
 A discovered volume is presented as a **spread**: a left leaf carrying the discovery marker, the shelf locator, the consultation note and, beneath it, the book's motif as a plate; the narrative in the centre; and the shelf itself along the right.
 *   **Navigation:** top backlink `← Wall of Lives`.
-*   **Discovery Marker:** `YOU FOUND THE BOOK`.
-*   **Shelf Locator (`shelfLocator.ts`):** the thirty-two positions of this shelf drawn as upright marks with the current volume picked out, `VOLUME [N] · YOU ARE HERE` beneath it, and a line naming the other legible volume on the shelf or saying there is none.
+*   **Discovery Marker:** `VOLUME FOUND`.
+*   **Shelf Locator (`shelfLocator.ts`):** the thirty-two positions of this shelf drawn as upright marks with the current volume picked out, `VOLUME [N] OF 32` beneath it, and a line naming the other legible volume on the shelf or saying there is none.
 *   **Literary Title:** the book's formal title (`h1.book__title`), read in full here. The Wall withholds it entirely; a shelf shows it only as a spine.
 *   **Archival Assertion:** quiet line: `This book was already here.`
 *   **Consultation Note:** the Library's note of this reading: `Consulted at HH:MM on a <weekday>.`, taken from the visitor's own device clock and marked up as a `<time>` element. It is a reading-room record of the consultation, never a claim about the reader: no identity, no history, no inference, nothing stored, nothing transmitted. It is the only element of the page that differs between two readings of the same volume; title, passage, aftertaste and address never do.
@@ -88,7 +88,7 @@ A discovered volume is presented as a **spread**: a left leaf carrying the disco
     *   Heading: `NEARBY BOOKS`.
     *   Exactly two adjacent books, enforced at load time by the catalog validator.
     *   Every link states the exact difference from the current book (`nearby__difference`) before the destination headline and `OPEN →`. What waits there is another complete life, not an annotation on this one.
-*   **Shelf Walk (`shelfwalk`):** `← PREVIOUS VOLUME`, `BROWSE THIS SHELF`, `NEXT VOLUME →`. These address the Library by position rather than by accession number, so they lead into the adjacent addresses whatever stands there. Nearby books are adjacency in wording; the shelf walk is adjacency on the shelf. The two are deliberately unrelated.
+*   **Shelf Walk (`shelfwalk`):** `← PREVIOUS VOLUME`, `WALK THIS SHELF`, `NEXT VOLUME →`. These address the Library by position rather than by accession number, so they lead into the adjacent addresses whatever stands there. Nearby books are adjacency in wording; the shelf walk is adjacency on the shelf. The two are deliberately unrelated.
 *   **Continuation Actions:**
     *   `SHOW ME ANOTHER LIFE`: deterministically advances to the next root book in the canonical wall order, cycling continuously without repetition and never landing inside the narrative family just read.
     *   `← Wall of Lives`: returns directly to the wall.
@@ -342,7 +342,7 @@ NEARBY B: Every bodily trait combines with every other one.
 TITLE: Every Road
 WALL HOOK: you spend your whole life in transit, and no room ever becomes yours.
 NEARBY A: The journey continues without an engine and in the open.
-NEARBY B: Instead of crossing the territory, you spend your life flying over it between layovers.
+NEARBY B: Instead of crossing the territory, you spend your life flying over it between stopovers.
 
 19
 TITLE: The Exact Age
@@ -354,7 +354,7 @@ NEARBY B: After the final night, you live one more day.
 TITLE: Your Full Name
 WALL HOOK: your full name fits on a single line, and everything it means fills the rest of the book.
 NEARBY A: The same signature belongs to a completely different life.
-NEARBY B: Completely different people answer to your same name.
+NEARBY B: Completely different people answer to your name.
 
 21
 TITLE: Only the Gesture Remains
@@ -388,7 +388,7 @@ NEARBY B: The combinations eventually form a complete life.
 
 26
 TITLE: Written Twice
-WALL HOOK: your life is written minute by minute, and every page of it also appears in someone else's book.
+WALL HOOK: your life is written minute by minute, and every page of it also appears in someone else’s book.
 NEARBY A: The same evenings of your life are written from the other window, and the spine carries her name.
 NEARBY B: The four seconds in which you cross paths appear in both books, each inside the complete life of the other.
 
@@ -454,7 +454,7 @@ This status snapshot is the absolute boundary for future agents and developers.
 *   **No screen reader has been used at all.** Chromium at 320 / 390 / 1440 px covers the wall, the book spread, the shelf and the address view in both languages: no horizontal overflow anywhere, the language switcher keeps the open volume, and the wall's deal survives opening a life, browser Back, `SHOW ALL 27` and repeated redraws while a reload deals again.
 *   The final-hexagon boundary condition described in section 2.
 *   **Open defects recorded but not fixed**, carried here so they are not rediscovered as news:
-    *   ~~`--ink-faint` contrast~~ — **Resolved.** Functional and readable text migrated to `--ink-muted` (#6a6153, ≥ 4.56:1 AA on every background surface). `--ink-faint` (#8a8173) retained only for decorative SVG strokes, end labels and spine glyphs.
+    *   ~~`--ink-faint` contrast~~ — **Resolved.** Functional and readable text (including `.homage` in the footer) migrated to `--ink-muted` (#6a6153, ≥ 4.56:1 AA on every background surface). `--ink-faint` (#8a8173) retained only for decorative SVG strokes, end labels and spine glyphs.
     *   ~~Shared motifs on the wall~~ — **Resolved.** Every root book has a motif of its own, drawn from its premise.
 
 ### APPROVED NEXT

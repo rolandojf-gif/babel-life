@@ -1,10 +1,10 @@
-# Guía editorial de traducción al español
+# Guía editorial y de estilo — edición española
 
-## Babel Life — edición española
+## Babel Life — castellano como edición maestra
 
-Esta guía es obligatoria para cualquier traducción de la edición española de *Babel Life*. No se trata de trasladar palabras de una lengua a otra: la edición española debe leerse como si hubiera sido escrita originalmente en un español literario natural.
+Esta guía fija el estilo, la voz y la terminología de la edición española de *Babel Life* y sirve de referencia para el trabajo bilingüe con su edición hermana en inglés. El castellano (`src/content/catalog.es.json`) es la edición maestra redactada originalmente en español literario natural; la edición inglesa (`src/content/catalog.json`) es su edición traducida y hermana, alineada por identidad y orden con el mapa congelado en inglés de `docs/BLUEPRINT.md` (secc. 4).
 
-La fuente de autoridad es el sentido, el ritmo y el efecto del original inglés. Cuando una traducción literal suene traducida, hay que reescribirla. Si una elección resulta dudosa, debe conservarse la precisión y la contención del original antes que su sintaxis.
+Cuando se revisen ambas ediciones o se adapte cualquier pieza de interfaz desde el inglés, la autoridad editorial es el sentido, el ritmo y la contención propios de *Babel Life*, nunca la sintaxis inglesa literal. Si una solución resulta dudosa, debe prevalecer siempre la precisión y la sobriedad del español natural.
 
 ## 1. Variedad del español
 
@@ -12,33 +12,33 @@ La fuente de autoridad es el sentido, el ritmo y el efecto del original inglés.
 - Evitar vocabulario específicamente latinoamericano: por ejemplo, *computadora*, *celular*, *manejar*, *platicar*, *cartera* en el sentido de bolso o *banqueta*.
 - Preferir las formas habituales en España: *ordenador*, *móvil*, *conducir*, *hablar*, *bolso* y *acera*, cuando el contexto las requiera.
 - Evitar localismos, coloquialismos muy marcados y jerga regional. El texto puede ser coloquial cuando lo exige la escena, pero no debe parecer situado en una región concreta.
-- Usar *vosotros* solo cuando el original se dirija explícitamente a un grupo; la interfaz se dirige normalmente al visitante en segunda persona singular, con *tú* implícito o explícito según la frase.
+- Usar *vosotros* solo cuando la escena se dirija explícitamente a un grupo; la interfaz se dirige normalmente al visitante en segunda persona singular, con *tú* implícito o explícito según la frase.
 
 ## 2. Voz literaria
 
-La voz debe conservar el tono contenido, preciso y ligeramente inquietante del original.
+La voz debe mantener un tono contenido, preciso y ligeramente inquietante.
 
-- No embellecer el texto ni hacerlo más poético que la fuente.
+- No embellecer el texto ni recargarlo artificialmente.
 - No explicar la ambigüedad, la rareza ni las consecuencias de una premisa.
 - No añadir metáforas, contexto, psicología o interpretación.
 - Mantener breves las frases breves siempre que el español lo permita.
 - Preservar la elipsis y la sobriedad. Lo cotidiano debe seguir siendo cotidiano: la pasta, el vaso, la caldera, el cajón o el autobús no necesitan una carga simbólica añadida.
-- Evitar intensificadores innecesarios: *de pronto*, *extrañamente*, *inexplicablemente*, *en realidad* y equivalentes no deben añadirse si no están en la fuente.
+- Evitar intensificadores innecesarios: *de pronto*, *extrañamente*, *inexplicablemente*, *en realidad* y equivalentes deben omitirse salvo estricta necesidad.
 - Mantener la distancia de la narración en segunda persona. El texto observa lo que ocurre; no juzga al lector ni le dicta cómo sentirse.
 
-Los titulares en mayúsculas pueden ser secos y directos. Los *hooks* deben entrar inmediatamente en la situación. Las líneas de poso final (*aftertaste*) deben ser breves, recordables y algo abiertas, sin convertirse en aforismos ornamentales. Las diferencias entre volúmenes vecinos deben ser exactas, verificables y sin insinuaciones adicionales.
+Los titulares en mayúsculas pueden ser secos y directos. Los *hooks* deben entrar inmediatamente en la situación. Las líneas de poso final (*aftertaste*) deben ser breves, recordables y algo abiertas, sin convertirse en aforismos ornamentales. Las diferencias entre libros cercanos deben ser exactas, verificables y sin insinuaciones adicionales.
 
-## 3. Filosofía de traducción
+## 3. Criterio bilingüe y adaptación
 
-Traducir el significado, el ritmo y el efecto, no cada palabra.
+Al trasladar textos entre la edición maestra en castellano y la edición hermana en inglés (o al alinear microcopy de interfaz), se traslada el significado, el ritmo y el efecto, nunca palabra por palabra.
 
 1. Comprender qué cambia y qué permanece en la escena.
-2. Redactar una primera versión que conserve todos los datos.
-3. Reescribir la sintaxis para que resulte idiomática en español.
+2. Redactar una versión que conserve todos los datos y la paridad estructural.
+3. Cuidar que la sintaxis resulte idiomática en la lengua de destino, sin calcos en ninguna dirección.
 4. Comprobar que no se ha añadido interpretación ni eliminado precisión.
-5. Leer en voz alta: la prosa debe avanzar con naturalidad, sin calcos reconocibles del inglés.
+5. Leer en voz alta: la prosa debe avanzar con naturalidad, como si hubiera sido concebida en esa lengua.
 
-Los títulos pueden adaptarse cuando una traducción literal sea torpe, ambigua o demasiado explicativa. La adaptación debe conservar la función del título y su grado de sobriedad. Un *hook* ha de sonar inmediato e intrigante en español, no como una sinopsis de marketing. Un *aftertaste* debe seguir siendo conciso y memorable. Una diferencia vecina debe decir exactamente qué cambia, aunque el resultado sea menos elegante.
+Los títulos pueden adaptarse entre ediciones cuando un equivalente literal resulte torpe, ambiguo o demasiado explicativo. La adaptación debe conservar la función del título y su grado de sobriedad. Un *hook* ha de sonar inmediato e intrigante, no como una sinopsis de marketing. Un *aftertaste* debe seguir siendo conciso y memorable. Una diferencia entre libros cercanos debe decir exactamente qué cambia desde el libro abierto, aunque el resultado sea menos elegante.
 
 ## 4. Terminología de Babel
 
@@ -50,13 +50,13 @@ Usar de forma consistente las siguientes soluciones preferentes:
 | *Library* | **Biblioteca** | Mayúscula cuando se refiere a la Biblioteca de Babel dentro del mundo de la obra; minúscula cuando sea una biblioteca genérica. |
 | *book* | **libro** | Objeto o texto individual en sentido general. |
 | *volume* | **volumen** | Usar cuando el sistema distingue una vida o ejemplar concreto dentro de la Biblioteca. No alternar gratuitamente con *libro*. |
-| *shelf* | **estantería** | La unidad física que contiene volúmenes. |
-| *wall* | **pared** | La superficie o agrupación de estanterías. No usar *muro* salvo que el contexto físico exija una pared maciza. |
-| *address* | **dirección** | Coordenada permanente de un volumen o una estantería. |
+| *shelf* | **anaquel** | La unidad física que contiene volúmenes. |
+| *wall* | **pared** | La superficie o agrupación de anaqueles. No usar *muro* salvo que el contexto físico exija una pared maciza. |
+| *address* | **dirección** | Coordenada permanente de un volumen o un anaquel. |
 | *legible* | **legible** | Para un volumen cuyo contenido puede leerse en esta edición. |
 | *illegible* | **ilegible** | Para una dirección presente cuyo contenido no puede leerse. |
-| *nearby volumes* | **volúmenes cercanos** | Etiqueta editorial y navegación. |
-| *Wall of Lives* | **Muro de vidas** | Nombre del muro principal y de la navegación de retorno. Es nombre propio: no confundir con *pared*, que sigue siendo la superficie física de estanterías. |
+| *nearby books* | **libros cercanos** | Etiqueta editorial y navegación. |
+| *Wall of Lives* | **Muro de vidas** | Nombre del muro principal y de la navegación de retorno. Es nombre propio: no confundir con *pared*, que sigue siendo la superficie física de anaqueles. |
 | *edition* | **edición** | Esta versión concreta de la Biblioteca y de sus textos imprimibles. |
 
 No traducir *Babel Life* como **Vida de Babel**: es el nombre propio del proyecto. *Library of Babel* sí se traduce como **Biblioteca de Babel**, incluso cuando aparezca dentro de una frase. No conservar términos ingleses por prestigio o por comodidad. Solo debe permanecer en inglés **Babel Life**, por ser la marca y título del proyecto; los nombres de claves técnicas, identificadores, rutas y valores de código no forman parte de la prosa editorial y no se traducen aquí.
@@ -64,7 +64,7 @@ No traducir *Babel Life* como **Vida de Babel**: es el nombre propio del proyect
 ### Distinciones que no deben perderse
 
 - *book* puede ser **libro** cuando se habla del objeto o del texto; *volume* debe ser **volumen** cuando la frase compara ejemplares vecinos o una posición de la Biblioteca.
-- *shelf* es la estantería física; *address* es la dirección abstracta o permanente.
+- *shelf* es el anaquel físico; *address* es la dirección abstracta o permanente.
 - *legible* describe la disponibilidad de lectura, no la calidad literaria del texto.
 - *edition* no significa una nueva traducción de cada frase, sino la edición concreta que puede mostrar ciertos volúmenes.
 
@@ -72,19 +72,19 @@ No traducir *Babel Life* como **Vida de Babel**: es el nombre propio del proyect
 
 La interfaz debe sentirse editorial y literaria, no como software genérico.
 
-- Mantener las etiquetas estructurales en mayúsculas cuando el original las presenta así, pero traducirlas a un español natural: `LA BIBLIOTECA`, `VOLÚMENES CERCANOS`, `VOLUMEN ANTERIOR`.
+- Mantener las etiquetas estructurales en mayúsculas en un español natural y sobrio: `LA BIBLIOTECA`, `LIBROS CERCANOS`, `VOLUMEN ANTERIOR`.
 - Las llamadas a la acción deben ser verbos claros y sobrios: `ABRIR ESTA VIDA`, `MOSTRARME ALGO MÁS EXTRAÑO`, `ENTRAR EN LA BIBLIOTECA`.
 - No usar fórmulas de producto como `HAZ CLIC AQUÍ`, `DESCUBRE AHORA` o `EXPERIENCIA PERSONALIZADA`.
-- Las minúsculas del original pueden conservarse si expresan una invitación más íntima, por ejemplo `abrir esta estantería`; no convertirlas automáticamente en una etiqueta imperativa de aplicación.
+- Las minúsculas pueden conservarse cuando expresen una invitación más íntima, por ejemplo `recorrer este anaquel`; no convertirlas automáticamente en una etiqueta imperativa de aplicación.
 - El texto accesible y las etiquetas de navegación deben seguir el mismo vocabulario editorial que el texto visible.
-- No suavizar una afirmación inquietante para hacerla más amable ni añadir instrucciones que el original no da.
+- No suavizar una afirmación inquietante para hacerla más amable ni añadir instrucciones innecesarias.
 
 ## 6. Puntuación y tipografía
 
 - Usar comillas angulares españolas: «así». Para una cita dentro de otra, usar comillas inglesas: “así”. Las comillas tipográficas rectas solo se toleran en código.
 - Usar raya (—) para incisos y diálogos cuando los haya; no sustituirla indiscriminadamente por guion (-). Mantener los espacios de la convención española: `palabra — palabra` en incisos aislados según la composición de la frase, y raya pegada al texto del inciso en la norma dialogal.
 - Usar punto y coma y dos puntos solo cuando aclaren una relación ya presente; no recargar la puntuación para hacer la prosa más solemne.
-- Mantener el punto en los decimales en español: `0,3 segundos`; separar los millares con punto cuando se escriban como número: `1.312.000`. En cifras de interfaz, respetar el formato técnico existente cuando sea necesario para no alterar un dato.
+- Mantener la coma en los decimales en español: `0,3 segundos`; separar los millares con punto cuando se escriban como número: `1.312.000`. En cifras de interfaz, respetar el formato técnico existente cuando sea necesario para no alterar un dato.
 - Usar el formato horario de veinticuatro horas y dos cifras cuando la fuente lo haga: `08:14`, `19:12`, `06:41:12`. No convertirlo en «las ocho y catorce» en un registro editorial que necesita precisión.
 - Escribir las fechas en español como `4 de mayo de 2019`, `11 de junio` y `martes 8 de octubre`. No anteponer ceros a los días.
 - Los nombres de meses y días de la semana van en minúscula, salvo al inicio de oración.
@@ -123,9 +123,9 @@ No convertir «The flatter handle dries beside the sink» en «El humilde mango,
 
 Evitar «la vida continúa normalmente», «el libro contiene ambos», «la sombra consigue llegar allí segundo» cuando suenen mecánicos o calcados. Redactar según el español: «La vida sigue igual», «El libro conserva los dos», «Tu sombra llega un segundo después». La corrección no autoriza a borrar la extrañeza: solo elimina el rastro de la máquina.
 
-## 8. Ejemplos antes/después
+## 8. Ejemplos antes/después (calcos que deben evitarse)
 
-Los ejemplos proceden del catálogo inglés existente. Las versiones malas son deliberadamente literales o defectuosas; sirven para fijar los límites de la edición.
+Los ejemplos contrastan enunciados en inglés con calcos defectuosos y la redacción natural en español; sirven para fijar los límites de estilo y evitar anglicismos al revisar ambas ediciones.
 
 ### Ejemplo 1 — precisión y sintaxis
 
@@ -273,14 +273,14 @@ El español exige el adverbio negativo y la reformulación de *contains*. La ver
 
 ## 9. Lista de comprobación editorial
 
-Antes de aprobar una traducción, comprobar:
+Antes de aprobar una revisión editorial o bilingüe, comprobar:
 
-- ¿Suena escrita originalmente en español de España?
+- ¿Suena escrito originalmente en español de España?
 - ¿Se ha conservado cada dato, medida, hora, relación y diferencia?
-- ¿La sintaxis ha dejado de sonar inglesa sin que se haya explicado la rareza?
+- ¿La sintaxis evita calcos del inglés sin explicar la rareza?
 - ¿Los titulares, *hooks* y *aftertastes* mantienen su función y su longitud razonable?
-- ¿Se usan **Biblioteca**, **libro**, **volumen**, **estantería**, **pared**, **dirección**, **legible**, **ilegible** y **edición** de forma consistente?
+- ¿Se usan **Biblioteca**, **libro**, **libros cercanos**, **volumen**, **anaquel**, **pared**, **dirección**, **legible**, **ilegible** y **edición** de forma consistente?
 - ¿Las llamadas a la acción parecen parte de una obra editorial, no de una aplicación genérica?
 - ¿Se han evitado localismos, falsos amigos, pronombres innecesarios y metáforas nuevas?
 - ¿La puntuación, las fechas, las horas, los decimales y las mayúsculas siguen esta guía?
-- ¿La lectura final conserva el silencio y el poso del original?
+- ¿La lectura final conserva el silencio y el poso de la edición?

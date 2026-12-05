@@ -75,11 +75,11 @@
       "neighbors": [
         {
           "targetBookId": "b0007",
-          "difference": "El nacimiento ocurre en tus circunstancias exactas."
+          "difference": "Esos cuatro segundos desaparecen: naces en tu segundo exacto."
         },
         {
           "targetBookId": "b0019",
-          "difference": "Cambian el lugar, la fecha y las demás circunstancias posibles del nacimiento."
+          "difference": "No cambian solo cuatro segundos, sino el lugar, la fecha y toda circunstancia del nacimiento."
         }
       ]
     },
@@ -99,11 +99,11 @@
       "neighbors": [
         {
           "targetBookId": "b0007",
-          "difference": "El nacimiento ocurre en tus circunstancias exactas."
+          "difference": "Desaparecen las demás salas y fechas: queda solo tu nacimiento exacto."
         },
         {
           "targetBookId": "b0022",
-          "difference": "Naces cuatro segundos después y nada más cambia."
+          "difference": "Todas las circunstancias vuelven a ser las tuyas, salvo que naces cuatro segundos después."
         }
       ]
     },
@@ -147,11 +147,11 @@
       "neighbors": [
         {
           "targetBookId": "b0003",
-          "difference": "La infancia coincide exactamente con la que recuerdas."
+          "difference": "Llegas a esta misma tarde desde la infancia que de verdad recuerdas."
         },
         {
           "targetBookId": "b0018",
-          "difference": "Un pupitre distinto conduce a una persona irreconocible."
+          "difference": "En vez de otra infancia que converge aquí, un pupitre distinto te aleja de quien eres."
         }
       ]
     },
@@ -172,11 +172,11 @@
       "neighbors": [
         {
           "targetBookId": "b0003",
-          "difference": "La infancia coincide exactamente con la que recuerdas."
+          "difference": "Conservas el pupitre junto a la ventana y tu infancia coincide con la que recuerdas."
         },
         {
           "targetBookId": "b0016",
-          "difference": "Otra infancia converge en esta misma tarde."
+          "difference": "En vez de un pupitre cambia toda la infancia, pero desemboca en esta misma tarde."
         }
       ]
     },
@@ -220,11 +220,11 @@
       "neighbors": [
         {
           "targetBookId": "b0031",
-          "difference": "La vida transcurre en tu primera lengua."
+          "difference": "Hablas solo en tu primera lengua, con todas las palabras que te da y las que te faltan."
         },
         {
           "targetBookId": "b0033",
-          "difference": "Se combinan todas las lenguas que podrías entender."
+          "difference": "En lugar de una misma frase en otra lengua, se combinan todas las que podrías entender a lo largo de la vida."
         }
       ]
     },
@@ -236,18 +236,18 @@
       "headline": "TODO LO QUE PODRÍAS ENTENDER",
       "title": "Todo lo que podrías entender",
       "passage": [
-        "Una estantería contiene las vidas en que hablas una lengua; la siguiente, dos; después vienen todas las combinaciones posibles.",
+        "Hay libros donde hablas una lengua; otros donde hablas dos; y otros para todas las combinaciones posibles.",
         "En unos libros discutes con tu familia en un idioma y trabajas en otro. En otros piensas, cuentas, insultas, amas y mueres usando palabras diferentes. Cada lengua se combina con cada país, educación, profesión y relación."
       ],
       "aftertaste": "Puedes entender una palabra y no reconocer la vida en que la usas.",
       "neighbors": [
         {
           "targetBookId": "b0031",
-          "difference": "La vida transcurre en tu primera lengua."
+          "difference": "Todas las combinaciones se reducen a la única lengua que aprendiste primero."
         },
         {
           "targetBookId": "b0032",
-          "difference": "La misma declaración se pronuncia en otra lengua."
+          "difference": "Solo una declaración pasa de una lengua a otra, arrastrando cada vez otra infancia."
         }
       ]
     },
@@ -292,11 +292,11 @@
       "neighbors": [
         {
           "targetBookId": "b0006",
-          "difference": "El libro conserva la secuencia exacta de tus jornadas de trabajo."
+          "difference": "Las demás carreras desaparecen y queda la secuencia exacta de tus jornadas de trabajo."
         },
         {
           "targetBookId": "b0009",
-          "difference": "Cambian todos los trabajos y el orden en que los realizas."
+          "difference": "Los oficios y su orden cambian sin converger en esa tarde de las ocho y cuarto."
         }
       ]
     },
@@ -315,11 +315,11 @@
       "neighbors": [
         {
           "targetBookId": "b0006",
-          "difference": "El libro conserva la secuencia exacta de tus jornadas de trabajo."
+          "difference": "Todas las demás secuencias ceden el paso a las jornadas de trabajo de tu vida."
         },
         {
           "targetBookId": "b0002",
-          "difference": "Carreras completamente distintas convergen a las ocho y cuarto."
+          "difference": "Todas esas carreras dispares llegan a casa en el mismo minuto: las ocho y cuarto."
         }
       ]
     },
@@ -363,11 +363,11 @@
       "neighbors": [
         {
           "targetBookId": "b0005",
-          "difference": "Duermes en la secuencia exacta de habitaciones que conoces."
+          "difference": "También esa noche duermes en tu propia habitación."
         },
         {
           "targetBookId": "b0034",
-          "difference": "Cambian todas las casas y secuencias de direcciones posibles."
+          "difference": "No cambia solo una noche: pasas la vida entera bajo otros techos."
         }
       ],
       "crossings": [
@@ -393,11 +393,11 @@
       "neighbors": [
         {
           "targetBookId": "b0005",
-          "difference": "Duermes en la secuencia exacta de habitaciones que conoces."
+          "difference": "Todas las direcciones vuelven a la secuencia de habitaciones que conoces, incluida la de esta noche."
         },
         {
           "targetBookId": "b0020",
-          "difference": "Solo cambia la habitación de una noche."
+          "difference": "Casi todos los techos coinciden con los tuyos; solo la habitación de una noche se desplaza unos metros."
         }
       ]
     },
@@ -440,11 +440,11 @@
       "neighbors": [
         {
           "targetBookId": "b0008",
-          "difference": "Aparece la configuración exacta de hijos de esta vida."
+          "difference": "La concepción no se adelanta: esta vida conserva sus hijos exactos, o su ausencia."
         },
         {
           "targetBookId": "b0035",
-          "difference": "Aparecen todos los hijos posibles en cada orden y cantidad."
+          "difference": "En lugar de un solo instante adelantado, aparecen todos los hijos posibles en cada orden y cantidad."
         }
       ]
     },
@@ -456,18 +456,18 @@
       "headline": "LA POBLACIÓN AUSENTE",
       "title": "La población ausente",
       "passage": [
-        "Una sección de la Biblioteca contiene todos los hijos que podrías tener con cada persona, en cada fecha, en cada orden y cantidad. Algunos comparten casi todo; otros no podrían reconocerse.",
+        "En la Biblioteca están todos los hijos que podrías tener con cada persona, en cada fecha, en cada orden y cantidad. Algunos comparten casi todo; otros no podrían reconocerse.",
         "Sus vidas se combinan con sus amistades, parejas, trabajos y descendientes. Ninguno es un borrador de otro. Cada cual es tan real y cotidiano como tú."
       ],
       "aftertaste": "Ni siquiera tendrías tiempo de aprender sus nombres.",
       "neighbors": [
         {
           "targetBookId": "b0008",
-          "difference": "Aparece la configuración exacta de hijos de esta vida."
+          "difference": "Entre todas las combinaciones, esta vida conserva sus hijos exactos, o su ausencia."
         },
         {
           "targetBookId": "b0023",
-          "difference": "La concepción ocurre un instante antes y aparece otra persona."
+          "difference": "Solo se adelanta un instante la concepción y aparece una sola persona distinta."
         }
       ]
     },
@@ -511,11 +511,11 @@
       "neighbors": [
         {
           "targetBookId": "b0010",
-          "difference": "El libro conserva las vidas exactas de tus padres antes de ti."
+          "difference": "Tus padres conservan no solo sus cuerpos y nombres, sino las vidas exactas que llevaron antes de ti."
         },
         {
           "targetBookId": "b0026",
-          "difference": "Una o ambas personas que son tus padres cambian."
+          "difference": "No cambian solo sus decisiones: uno o ambos padres son otras personas."
         }
       ]
     },
@@ -527,24 +527,24 @@
       "headline": "OTROS NOMBRES ANTES DEL TUYO",
       "title": "Otros nombres antes del tuyo",
       "passage": [
-        "Más lejos están los libros donde cambia uno de tus padres, y después ambos. Personas que hoy no conoces son tus padres en esos libros.",
+        "Hay libros donde cambia uno de tus padres, y otros donde cambian ambos. Personas que hoy no conoces son tus padres en esos libros.",
         "En algunos conservas el nombre que tienes ahora o la misma fecha de nacimiento; en otros también cambian."
       ],
       "aftertaste": "¿A quién te parecerías antes de aprender a distinguir las caras?",
       "neighbors": [
         {
           "targetBookId": "b0010",
-          "difference": "El libro conserva las vidas exactas de tus padres antes de ti."
+          "difference": "Esos desconocidos desaparecen y el libro conserva las vidas exactas de tus padres antes de ti."
         },
         {
           "targetBookId": "b0025",
-          "difference": "Los mismos padres viven de otra manera."
+          "difference": "Tus padres vuelven a ser las mismas personas, pero viven de otra manera."
         }
       ],
       "crossings": [
         {
           "targetBookId": "b0059",
-          "difference": "Conservas ese otro cuerpo, pero naces de tus padres de siempre."
+          "difference": "Ya no cambian tus padres, sino tu cuerpo: naces de los mismos, el mismo día y en la misma habitación."
         }
       ]
     },
@@ -589,11 +589,11 @@
       "neighbors": [
         {
           "targetBookId": "b0011",
-          "difference": "Los hechos y los recuerdos coinciden con los de esta vida."
+          "difference": "Vuelve el resto de tu memoria: coinciden tanto los hechos como lo que recuerdas aquí."
         },
         {
           "targetBookId": "b0036",
-          "difference": "Cambian todas las combinaciones de recuerdos y olvidos."
+          "difference": "En vez de dejar una sola tarde, el olvido se combina con los mismos hechos de todas las formas posibles."
         }
       ]
     },
@@ -612,11 +612,11 @@
       "neighbors": [
         {
           "targetBookId": "b0011",
-          "difference": "Los hechos y los recuerdos coinciden con los de esta vida."
+          "difference": "Las variantes se cierran sobre los hechos y recuerdos exactos de esta vida."
         },
         {
           "targetBookId": "b0027",
-          "difference": "De la infancia solo permanece el recuerdo de una tarde."
+          "difference": "Entre todas esas formas de olvidar, solo una tarde de la infancia sobrevive hasta la vejez."
         }
       ]
     },
@@ -661,17 +661,17 @@
       "neighbors": [
         {
           "targetBookId": "b0012",
-          "difference": "Posees la secuencia exacta de objetos de esta vida."
+          "difference": "El clip azul nunca entra en tu bolsillo: el inventario coincide con el de esta vida."
         },
         {
           "targetBookId": "b0037",
-          "difference": "Cambian todos los objetos y sus secuencias de adquisición y pérdida."
+          "difference": "No cambia solo un clip, sino todos los objetos y sus secuencias de adquisición y pérdida."
         }
       ],
       "crossings": [
         {
           "targetBookId": "b0078",
-          "difference": "Lo que guardas un momento y desechas no es un clip, sino una frase que nunca dices."
+          "difference": "Lo único que altera el registro ya no es un clip durante diecisiete minutos, sino una frase breve que no llega a formarse."
         }
       ]
     },
@@ -683,18 +683,18 @@
       "headline": "TODAS TUS COSAS",
       "title": "Todas tus cosas",
       "passage": [
-        "Una estantería cambia un objeto cada vez. Las siguientes cambian dos, cien, todos.",
+        "En unos libros cambia un objeto cada vez. En otros cambian dos, cien, todos.",
         "Hay vidas con habitaciones llenas y vidas en las que casi nada lleva tu nombre. Cada coche se combina con cada llave; cada fotografía, con cada casa; cada prenda, con cada día en que podrías usarla. Después se ordenan todas las secuencias de adquisición y pérdida."
       ],
       "aftertaste": "Puedes conservar la llave y perder lo que abría.",
       "neighbors": [
         {
           "targetBookId": "b0012",
-          "difference": "Posees la secuencia exacta de objetos de esta vida."
+          "difference": "Todos los demás inventarios desaparecen y queda la secuencia exacta de objetos de esta vida."
         },
         {
           "targetBookId": "b0028",
-          "difference": "Un clip azul te pertenece durante diecisiete minutos."
+          "difference": "Todo el inventario coincide con el tuyo salvo un clip azul que posees durante diecisiete minutos."
         }
       ]
     },
@@ -739,11 +739,11 @@
       "neighbors": [
         {
           "targetBookId": "b0038",
-          "difference": "Cada movimiento sigue la ruta exacta de esta vida."
+          "difference": "Ese pie se apoya donde siempre: cada movimiento sigue la ruta exacta de esta vida."
         },
         {
           "targetBookId": "b0040",
-          "difference": "Cambian todas las rutas y las personas encontradas en ellas."
+          "difference": "No se desvía un solo paso un palmo: cambian todas las rutas y las personas que encuentras en ellas."
         }
       ]
     },
@@ -763,11 +763,11 @@
       "neighbors": [
         {
           "targetBookId": "b0038",
-          "difference": "Cada movimiento sigue la ruta exacta de esta vida."
+          "difference": "Desaparecen los demás cruces y queda la secuencia exacta de movimientos de esta vida."
         },
         {
           "targetBookId": "b0039",
-          "difference": "Un solo paso cae veinte centímetros a la izquierda."
+          "difference": "Todas las rutas y encuentros vuelven a ser los tuyos; solo un paso cae veinte centímetros a la izquierda."
         }
       ]
     },
@@ -889,7 +889,7 @@
       "neighbors": [
         {
           "targetBookId": "b0044",
-          "difference": "Naces en la familia que vive frente a tu casa."
+          "difference": "Entre todas las puertas de la calle, naces detrás de la que está frente a tu casa."
         },
         {
           "targetBookId": "b0046",
@@ -913,7 +913,7 @@
       "neighbors": [
         {
           "targetBookId": "b0044",
-          "difference": "Naces en la familia que vive frente a tu casa."
+          "difference": "No creces en otra parte, sino en la familia que vive justo frente a tu casa."
         },
         {
           "targetBookId": "b0045",
@@ -1033,7 +1033,7 @@
       "headline": "UN MARTES",
       "title": "Un martes",
       "passage": [
-        "Este libro coincide con el anterior durante toda tu vida salvo una mañana.",
+        "Este libro coincide en todo con la vida en que el calcetín izquierdo va primero, salvo una mañana.",
         "Un martes, a los cuarenta y seis años, te pones primero el calcetín derecho. No te das cuenta. Nadie lo ve.",
         "El resto del libro vuelve a coincidir hasta la última palabra."
       ],
@@ -1112,11 +1112,11 @@
       "neighbors": [
         {
           "targetBookId": "b0053",
-          "difference": "Coinciden exactamente todas las palabras y todos los silencios."
+          "difference": "Ese silencio recupera su duración exacta: coinciden todas las palabras y todas las pausas."
         },
         {
           "targetBookId": "b0055",
-          "difference": "Cambian todas las palabras, pausas y conversaciones posibles."
+          "difference": "No se alarga solo un silencio: cambian todas las palabras, pausas y conversaciones posibles."
         }
       ],
       "crossings": [
@@ -1141,11 +1141,11 @@
       "neighbors": [
         {
           "targetBookId": "b0053",
-          "difference": "Coinciden exactamente todas las palabras y todos los silencios."
+          "difference": "Desaparecen las demás conversaciones y quedan todas las palabras y silencios de tu vida."
         },
         {
           "targetBookId": "b0054",
-          "difference": "Una pausa dura un segundo más y nada más cambia."
+          "difference": "Todo lo que dices coincide con esta vida; solo una pausa antes de responder dura un segundo más."
         }
       ]
     },
@@ -1189,11 +1189,11 @@
       "neighbors": [
         {
           "targetBookId": "b0056",
-          "difference": "Cada noche coincide con la de esta vida."
+          "difference": "También esa noche duermes del mismo lado: todas tus noches coinciden con las de esta vida."
         },
         {
           "targetBookId": "b0058",
-          "difference": "Cambian todas las camas, posturas, interrupciones y compañías."
+          "difference": "No cambia solo una postura durante una noche, sino todas las camas, interrupciones y compañías."
         }
       ]
     },
@@ -1212,11 +1212,11 @@
       "neighbors": [
         {
           "targetBookId": "b0056",
-          "difference": "Cada noche coincide con la de esta vida."
+          "difference": "Desaparecen las demás camas y quedan las noches exactas de esta vida."
         },
         {
           "targetBookId": "b0057",
-          "difference": "Durante una noche duermes mirando hacia el otro lado."
+          "difference": "Todas tus noches coinciden con esta vida salvo una, en que duermes de cara a la pared."
         }
       ]
     },
@@ -1344,7 +1344,7 @@
       "crossings": [
         {
           "targetBookId": "b0049",
-          "difference": "El recorrido y el desgaste de tus piernas se conservan. Solo cambia de qué mueres."
+          "difference": "No hay viaje ni bicicleta: tu vida entera coincide hasta el último minuto ante el semáforo, donde solo cambia de qué mueres."
         }
       ]
     },
@@ -1412,11 +1412,11 @@
       "neighbors": [
         {
           "targetBookId": "b0065",
-          "difference": "La vida termina a tu edad exacta."
+          "difference": "Todas las demás duraciones desaparecen y queda una sola edad medida al segundo."
         },
         {
           "targetBookId": "b0067",
-          "difference": "Después de la última noche vives un día más."
+          "difference": "En lugar de cada duración posible, la misma vida continúa solo un día más."
         }
       ]
     },
@@ -1434,11 +1434,11 @@
       "neighbors": [
         {
           "targetBookId": "b0065",
-          "difference": "La vida termina a tu edad exacta."
+          "difference": "No despiertas para ese día de más: la vida termina en su segundo exacto."
         },
         {
           "targetBookId": "b0066",
-          "difference": "La vida termina a cada edad y después de cada último día posible."
+          "difference": "No se añade solo un día: la vida termina a cada edad y tras cada último día posible."
         }
       ]
     },
@@ -1483,11 +1483,11 @@
       "neighbors": [
         {
           "targetBookId": "b0068",
-          "difference": "Tu nombre conserva todo lo que actualmente significa."
+          "difference": "Tu nombre vuelve a reunir todo lo que aquí lo acompaña: cuerpo, familia, lengua y recuerdos."
         },
         {
           "targetBookId": "b0070",
-          "difference": "Personas completamente distintas responden a tu mismo nombre."
+          "difference": "No solo otra vida lleva tu firma: personas completamente distintas responden a tus mismas sílabas."
         }
       ],
       "crossings": [
@@ -1505,7 +1505,7 @@
       "headline": "TODOS BAJO TU NOMBRE",
       "title": "Todos bajo tu nombre",
       "passage": [
-        "Una sección entera repite tu nombre en los lomos. Dentro, cambian los cuerpos, edades, padres, idiomas, profesiones, hábitos y muertes.",
+        "Libros repartidos por la Biblioteca repiten tu nombre en el lomo. Dentro, cambian los cuerpos, edades, padres, idiomas, profesiones, hábitos y muertes.",
         "Algunos libros conservan un solo rasgo reconocible. Otros no conservan ninguno. Hay libros donde personas completamente distintas responden cuando alguien pronuncia esas mismas sílabas.",
         "Solo te resultaría familiar la ortografía."
       ],
@@ -1513,11 +1513,11 @@
       "neighbors": [
         {
           "targetBookId": "b0068",
-          "difference": "Tu nombre conserva todo lo que actualmente significa."
+          "difference": "Esas otras vidas desaparecen y tu nombre conserva todo lo que aquí significa."
         },
         {
           "targetBookId": "b0069",
-          "difference": "La misma firma pertenece a una vida completamente distinta."
+          "difference": "Solo otra vida lleva tu nombre, trazado en la misma firma por otra mano."
         }
       ]
     },
@@ -1560,11 +1560,11 @@
       "neighbors": [
         {
           "targetBookId": "b0071",
-          "difference": "Todo cambia salvo un gesto exacto."
+          "difference": "Lo que coincide entre dos vidas distintas no es un desayuno, sino un gesto exacto con una silla."
         },
         {
           "targetBookId": "b0073",
-          "difference": "Todo cambia salvo la última palabra."
+          "difference": "Lo único que coincide pasa de un desayuno a la última palabra."
         }
       ]
     },
@@ -1583,11 +1583,11 @@
       "neighbors": [
         {
           "targetBookId": "b0071",
-          "difference": "Todo cambia salvo un gesto exacto."
+          "difference": "En lugar de la última palabra, solo permanece idéntico un gesto con una silla."
         },
         {
           "targetBookId": "b0072",
-          "difference": "Dos vidas distintas comparten un desayuno exacto."
+          "difference": "Lo que comparten dos vidas distintas no es la última palabra, sino un desayuno exacto."
         }
       ]
     },
@@ -1708,11 +1708,11 @@
       "neighbors": [
         {
           "targetBookId": "b0077",
-          "difference": "La vida visible coincide, pero la experiencia interior cambia."
+          "difference": "No falta solo una frase: cambian todos los pensamientos y deseos dentro de tu vida visible."
         },
         {
           "targetBookId": "b0079",
-          "difference": "Cambian todas las interpretaciones, intenciones y combinaciones interiores."
+          "difference": "Más allá de un pensamiento ausente, se combinan todas las interpretaciones e intenciones interiores."
         }
       ]
     },
@@ -1733,11 +1733,11 @@
       "neighbors": [
         {
           "targetBookId": "b0077",
-          "difference": "La vida visible coincide, pero la experiencia interior cambia."
+          "difference": "Esas combinaciones se reducen a un libro donde tu vida visible no cambia pero toda tu experiencia interior es otra."
         },
         {
           "targetBookId": "b0078",
-          "difference": "Levantas el vaso y la frase que iba a cruzarte la cabeza no llega a formarse."
+          "difference": "Casi todos los pensamientos coinciden también: solo una frase no llega a formarse mientras levantas un vaso."
         }
       ]
     },
@@ -1930,11 +1930,11 @@
       "neighbors": [
         {
           "targetBookId": "b0086",
-          "difference": "Tu libro contiene tu vida entera, escrita desde dentro."
+          "difference": "Dejas su ventana y vuelves a tu propio libro, donde esas tardes siguen escritas desde dentro."
         },
         {
           "targetBookId": "b0088",
-          "difference": "Los cuatro segundos en que os cruzáis aparecen en ambos libros, cada uno dentro de la vida completa del otro."
+          "difference": "En lugar de veintiséis años frente a tu casa, apareces cuatro segundos sin nombre en el vestíbulo de un desconocido."
         }
       ],
       "crossings": [
@@ -1959,11 +1959,11 @@
       "neighbors": [
         {
           "targetBookId": "b0086",
-          "difference": "Tu libro contiene tu vida entera, escrita desde dentro."
+          "difference": "Dejas su libro por el tuyo, donde esos cuatro segundos forman parte de tu vida entera."
         },
         {
           "targetBookId": "b0087",
-          "difference": "Las mismas tardes de tu vida están escritas desde la otra ventana, y el lomo lleva su nombre."
+          "difference": "No son cuatro segundos en un vestíbulo, sino veintiséis años de tu lámpara al anochecer vistos desde enfrente."
         }
       ]
     },
@@ -2008,11 +2008,11 @@
       "neighbors": [
         {
           "targetBookId": "b0089",
-          "difference": "El libro contiene la vida de la persona que inventó aquellas tres páginas."
+          "difference": "Vuelves al libro de quien inventó aquellas tres páginas a los nueve años y las olvidó."
         },
         {
           "targetBookId": "b0091",
-          "difference": "Otra persona escribe durante su infancia tres páginas sobre alguien que coincide exactamente contigo."
+          "difference": "Los papeles se invierten: otro niño de nueve años escribe tres páginas sobre alguien que coincide contigo."
         }
       ]
     },
@@ -2036,7 +2036,7 @@
         },
         {
           "targetBookId": "b0090",
-          "difference": "El libro contiene la vida completa de la persona que coincide con el niño de aquellas tres páginas."
+          "difference": "Sigues la vida completa del niño que inventaste en aquellas tres páginas, no la de quien te inventó a ti."
         }
       ],
       "crossings": [
