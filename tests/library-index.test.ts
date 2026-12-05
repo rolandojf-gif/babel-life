@@ -163,7 +163,7 @@ describe('the library index', () => {
   it('prints the real address of the book it stands on, and only that', () => {
     const index = createLibraryIndex(aRoot);
     expect(printed(index.querySelector('.library-index__coordinate'))).toBe(address(aRoot));
-    expect(index.textContent).not.toContain(copy.lede);
+    expect(index.textContent).not.toContain('Open one.');
   });
 
   it('stands the locator on a nearby book as readily as on a root', () => {

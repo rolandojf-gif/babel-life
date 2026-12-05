@@ -165,9 +165,56 @@ describe('the shelf locator', () => {
     expect(locator.tagName).toBe('DIV');
     expect(locator.querySelector('a')).toBeNull();
     expect(locator.tabIndex).toBeLessThan(0);
+    expect(locator.querySelector('.shelf-locator__here')?.textContent).toBe('VOLUME 1 OF 32');
+    expect(locator.querySelector('.shelf-locator__key-label')?.textContent?.startsWith(' ')).toBe(false);
     locator.click();
     expect(shelf.scrollIntoView).not.toHaveBeenCalled();
     expect(document.activeElement).not.toBe(shelf);
+  });
+});
+
+describe('scroll reveals in atmosphere', () => {
+  it('uses an eager observer margin and immediately reveals elements already inside the viewport', async () => {
+    vi.resetModules();
+    let capturedOptions: IntersectionObserverInit | undefined;
+    const observedElements: Element[] = [];
+    class FakeIntersectionObserver {
+      constructor(_cb: IntersectionObserverCallback, options?: IntersectionObserverInit) {
+        capturedOptions = options;
+      }
+      observe(el: Element): void {
+        observedElements.push(el);
+      }
+      unobserve(): void {}
+      disconnect(): void {}
+    }
+    vi.stubGlobal('IntersectionObserver', FakeIntersectionObserver);
+    vi.spyOn(window, 'innerHeight', 'get').mockReturnValue(800);
+
+    const container = document.createElement('div');
+    const visible = document.createElement('p');
+    visible.className = 'aftertaste';
+    visible.getBoundingClientRect = () =>
+      ({ top: 700, bottom: 740, left: 0, right: 300, width: 300, height: 40, x: 0, y: 700, toJSON: () => ({}) });
+
+    const belowFold = document.createElement('li');
+    belowFold.className = 'wall__cell';
+    belowFold.getBoundingClientRect = () =>
+      ({ top: 1200, bottom: 1400, left: 0, right: 300, width: 300, height: 200, x: 0, y: 1200, toJSON: () => ({}) });
+
+    container.append(visible, belowFold);
+    document.body.append(container);
+
+    const { refreshReveals } = await import('../src/views/atmosphere');
+    refreshReveals(container);
+
+    expect(capturedOptions).toEqual({ rootMargin: '0px 0px 40px 0px', threshold: 0.01 });
+    expect(visible.classList.contains('is-in')).toBe(true);
+    expect(observedElements).not.toContain(visible);
+    expect(belowFold.classList.contains('is-in')).toBe(false);
+    expect(observedElements).toContain(belowFold);
+
+    vi.resetModules();
   });
 });
 

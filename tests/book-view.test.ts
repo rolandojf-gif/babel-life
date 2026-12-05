@@ -7,10 +7,11 @@
 
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createBookView } from '../src/views/BookView';
-import { catalog } from '../src/library/catalog';
+import { anotherLifeAfter, catalog, findBook } from '../src/library/catalog';
 import { LOCALES } from '../src/content/locale';
 
 afterEach(() => {
+  vi.useRealTimers();
   window.history.replaceState(null, '', '/');
 });
 
@@ -78,18 +79,24 @@ describe('BookView', () => {
     }
   });
 
-  it('keeps the story and nearby lives before the volume details in reading order', () => {
+  it('orders the spread cleanly for reading and keyboard focus without desktop zig-zag or buried verso', () => {
     const view = createBookView('b0007', null);
     const children = Array.from(view.element.children);
+    const backIndex = children.findIndex((child) => child.classList.contains('backlink'));
     const storyIndex = children.findIndex((child) => child.classList.contains('spread__recto'));
-    const nearbyIndex = children.findIndex((child) => child.classList.contains('nearby'));
     const detailsIndex = children.findIndex((child) => child.classList.contains('spread__verso'));
     const shelfIndex = children.findIndex((child) => child.classList.contains('book__shelf'));
+    const nearbyIndex = children.findIndex((child) => child.classList.contains('nearby'));
+    const walkIndex = children.findIndex((child) => child.classList.contains('shelfwalk'));
+    const actionsIndex = children.findIndex((child) => child.classList.contains('book__actions'));
 
-    expect(storyIndex).toBeGreaterThanOrEqual(0);
-    expect(nearbyIndex).toBe(storyIndex + 1);
-    expect(detailsIndex).toBe(nearbyIndex + 1);
+    expect(backIndex).toBeGreaterThanOrEqual(0);
+    expect(storyIndex).toBe(backIndex + 1);
+    expect(detailsIndex).toBe(storyIndex + 1);
     expect(shelfIndex).toBeGreaterThan(detailsIndex);
+    expect(nearbyIndex).toBe(shelfIndex + 1);
+    expect(walkIndex).toBe(nearbyIndex + 1);
+    expect(actionsIndex).toBe(walkIndex + 1);
     expect(view.element.querySelectorAll('.book__shelf .shelf__link').length).toBeGreaterThan(0);
   });
 
@@ -115,5 +122,110 @@ describe('BookView', () => {
     expect(recto?.querySelector('.aftertaste')).not.toBeNull();
     expect(recto?.querySelector('.consulted')).toBeNull();
     expect(recto?.querySelector('.book__visual')).toBeNull();
+  });
+
+  it('uses singular Spanish grammar between 01:00 and 01:59 while preserving the time element', () => {
+    vi.useFakeTimers();
+    window.history.replaceState(null, '', '/es/');
+
+    vi.setSystemTime(new Date(2026, 3, 6, 1, 7)); // Monday 01:07
+    const oneAm = createBookView('b0007', null);
+    const oneLine = oneAm.element.querySelector('.consulted');
+    expect(oneLine?.textContent).toBe('Consultado a la 01:07 de un lunes.');
+    const oneTime = oneLine?.querySelector('time.consulted__time');
+    expect(oneTime?.getAttribute('datetime')).toBe('01:07');
+    expect(oneTime?.textContent).toBe('01:07');
+
+    vi.setSystemTime(new Date(2026, 3, 6, 0, 30)); // Monday 00:30
+    expect(createBookView('b0007', null).element.querySelector('.consulted')?.textContent).toBe(
+      'Consultado a las 00:30 de un lunes.',
+    );
+
+    vi.setSystemTime(new Date(2026, 3, 6, 13, 45)); // Monday 13:45
+    expect(createBookView('b0007', null).element.querySelector('.consulted')?.textContent).toBe(
+      'Consultado a las 13:45 de un lunes.',
+    );
+
+    window.history.replaceState(null, '', '/');
+    vi.setSystemTime(new Date(2026, 3, 6, 1, 7));
+    expect(createBookView('b0007', null).element.querySelector('.consulted')?.textContent).toBe(
+      'Consulted at 01:07 on a Monday.',
+    );
+  });
+});
+
+describe('BookView provenance remission slip (A2)', () => {
+  it.each(LOCALES)('shows a sober provenance note for intra-family arrival in %s', (locale) => {
+    window.history.replaceState(null, '', locale === 'es' ? '/es/' : '/');
+    const origin = findBook('b0041')!;
+    const edge = origin.neighbors[0]!;
+    const view = createBookView(edge.targetBookId, null, origin.id);
+
+    const verso = view.element.querySelector('.spread__verso')!;
+    const consulted = verso.querySelector('.consulted')!;
+    const slip = verso.querySelector('.book__remission');
+    expect(slip).not.toBeNull();
+    expect(slip?.classList.contains('book__remission--family')).toBe(true);
+    expect(consulted.nextElementSibling).toBe(slip);
+    expect(slip?.querySelector('.book__remission-back')).toBeNull();
+    expect(slip?.querySelector('.book__remission-note')?.textContent).toBe(
+      locale === 'es'
+        ? `Desde «${origin.title}» — ${edge.difference}`
+        : `From “${origin.title}” — ${edge.difference}`,
+    );
+  });
+
+  it.each(LOCALES)('shows the crossing provenance and a discreet return link in %s', (locale) => {
+    window.history.replaceState(null, '', locale === 'es' ? '/es/' : '/');
+    const origin = findBook('b0043')!;
+    const edge = origin.crossings![0]!;
+    const view = createBookView(edge.targetBookId, null, origin.id);
+
+    const slip = view.element.querySelector('.spread__verso .book__remission');
+    expect(slip).not.toBeNull();
+    expect(slip?.classList.contains('book__remission--crossing')).toBe(true);
+    expect(slip?.querySelector('.book__remission-note')?.textContent).toBe(
+      locale === 'es'
+        ? `Desde otra familia, «${origin.title}» — ${edge.difference}`
+        : `From another family, “${origin.title}” — ${edge.difference}`,
+    );
+    const back = slip?.querySelector<HTMLAnchorElement>('a.book__remission-back');
+    expect(back).not.toBeNull();
+    expect(back?.getAttribute('href')).toBe(`#book=${origin.id}`);
+    expect(back?.textContent).toBe(
+      locale === 'es' ? `←Volver a «${origin.title}»` : `←Return to “${origin.title}”`,
+    );
+  });
+
+  it.each(LOCALES)('notes the shared physical shelf between b0007 and b0071 in %s', (locale) => {
+    window.history.replaceState(null, '', locale === 'es' ? '/es/' : '/');
+    const origin = findBook('b0007')!;
+    const view = createBookView('b0071', null, 'b0007');
+
+    const slip = view.element.querySelector('.spread__verso .book__remission');
+    expect(slip).not.toBeNull();
+    expect(slip?.classList.contains('book__remission--shelf')).toBe(true);
+    expect(slip?.querySelector('.book__remission-note')?.textContent).toBe(
+      locale === 'es'
+        ? `Contiguo en este anaquel a «${origin.title}». Ninguna palabra los une.`
+        : `Beside “${origin.title}” on this shelf. No word connects them.`,
+    );
+
+    const reverseOrigin = findBook('b0071')!;
+    const reverse = createBookView('b0007', null, 'b0071');
+    const reverseSlip = reverse.element.querySelector('.spread__verso .book__remission');
+    expect(reverseSlip?.classList.contains('book__remission--shelf')).toBe(true);
+    expect(reverseSlip?.querySelector('.book__remission-note')?.textContent).toBe(
+      locale === 'es'
+        ? `Contiguo en este anaquel a «${reverseOrigin.title}». Ninguna palabra los une.`
+        : `Beside “${reverseOrigin.title}” on this shelf. No word connects them.`,
+    );
+  });
+
+  it('omits the remission slip on direct entry, wall arrival, or “Show me another life”', () => {
+    expect(createBookView('b0041', null, null).element.querySelector('.book__remission')).toBeNull();
+    const nextLife = anotherLifeAfter('b0041');
+    expect(createBookView(nextLife.id, null, 'b0041').element.querySelector('.book__remission')).toBeNull();
+    expect(createBookView('b0041', null, 'b0041').element.querySelector('.book__remission')).toBeNull();
   });
 });

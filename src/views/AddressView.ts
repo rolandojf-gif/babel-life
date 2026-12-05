@@ -44,9 +44,15 @@ export function createAddressView(coordinate: Coordinate): ViewHandle {
   const marker = element('p', 'found found--absent', copy.noLegibleVolume);
 
   const shelfLink = link(hashForShelf(shelfOf(coordinate)), 'coordinate coordinate--link');
-  for (const [index, field] of coordinateFields(coordinate).entries()) {
-    if (index > 0) shelfLink.append(element('span', 'coordinate__separator', ' · '));
-    shelfLink.append(element('span', 'coordinate__field', `${field.name} ${field.value}`));
+  const fields = coordinateFields(coordinate);
+  for (const [index, field] of fields.entries()) {
+    const item = element('span', 'coordinate__field', `${field.name}\u00a0${field.value}`);
+    if (index < fields.length - 1) {
+      item.append(element('span', 'coordinate__separator', '\u00a0·'));
+      shelfLink.append(item, document.createTextNode(' '));
+    } else {
+      shelfLink.append(item);
+    }
   }
   shelfLink.append(element('span', 'visually-hidden', ` — ${copy.openThisShelf}`));
 

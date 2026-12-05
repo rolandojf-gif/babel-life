@@ -61,7 +61,7 @@ export function createNearbyVolumes(book: Book, previousBookId: string | null = 
     anchor.setAttribute('data-nearby', 'true');
     if (crossing) anchor.append(element('span', 'nearby__family', copy.anotherFamily));
     const headline = element('span', 'nearby__headline', target.headline);
-    if (!crossing && target.id === previousBookId) {
+    if (target.id === previousBookId) {
       headline.append(element('span', 'nearby__previous', copy.previousBook));
     }
     anchor.append(

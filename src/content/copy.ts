@@ -22,7 +22,6 @@ export type Copy = {
   universeScaleUnit: string;
   /** Spoken form of a scale figure. `{mantissa}` already ends in the base ten. */
   scalePower: string;
-  lede: string;
   cardEyebrow: string;
   openThisLife: string;
   somethingStranger: string;
@@ -51,6 +50,16 @@ export type Copy = {
   pageOf: string;
   pageDescription: string;
   consulted: string;
+  /** Consultation line for the singular hour (01:00–01:59), e.g. Spanish “a la 01:xx”. */
+  consultedSingular: string;
+  /** Ephemeral provenance note when arriving from another book in the same family. */
+  remissionFamily: string;
+  /** Ephemeral provenance note when arriving across a family crossing. */
+  remissionCrossing: string;
+  /** Discreet return link offered only after crossing into another family. */
+  remissionReturn: string;
+  /** Ephemeral provenance note when arriving from another legible volume on the same shelf. */
+  remissionShelf: string;
   days: readonly [string, string, string, string, string, string, string];
   anotherLife: string;
   invalidAddress: string;

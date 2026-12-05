@@ -73,7 +73,7 @@ describe('NearbyVolumes', () => {
     }
   });
 
-  it('never invents a previous mark on direct entry or on a cross-family jump', () => {
+  it('never invents a previous mark on direct entry or on an unrelated jump, and marks a returned crossing', () => {
     const book = findBook('b0043')!;
     const direct = createNearbyVolumes(book);
     expect(direct.querySelector('.nearby__previous')).toBeNull();
@@ -81,6 +81,11 @@ describe('NearbyVolumes', () => {
     expect(remote.querySelector('.nearby__previous')).toBeNull();
     const crossings = [...remote.querySelectorAll('.nearby__link--crossing')];
     expect(crossings).toHaveLength(book.crossings?.length ?? 0);
+
+    const crossingTargetId = book.crossings![0]!.targetBookId;
+    const returned = createNearbyVolumes(book, crossingTargetId);
+    const returnedCrossing = returned.querySelector('.nearby__link--crossing');
+    expect(returnedCrossing?.querySelector('.nearby__previous')?.textContent).toBe('PREVIOUS');
   });
 
   it('retains the authored difference for every rotated neighbor', () => {

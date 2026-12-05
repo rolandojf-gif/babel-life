@@ -1,6 +1,13 @@
-import { copy } from '../content/copy';
+import { copy, fill } from '../content/copy';
 import { anotherLifeAfter, findBook } from '../library/catalog';
-import { coordinateFor, formatCoordinate, shelfOf, step, type Coordinate } from '../library/coordinates';
+import {
+  coordinateFor,
+  formatCoordinate,
+  shelfOf,
+  step,
+  type Coordinate,
+  type ShelfCoordinate,
+} from '../library/coordinates';
 import { hashForAddress, hashForShelf } from '../library/routing';
 import type { Book } from '../library/model';
 import { ACCENTS, createIllustration } from './illustrations';
@@ -18,13 +25,15 @@ const TIMESTAMP = /^\d{2}:\d{2}(:\d{2})?$/;
  * It records the reading, and claims nothing whatever about the reader.
  */
 function createConsultationLine(now: Date): HTMLParagraphElement {
-  const hours = String(now.getHours()).padStart(2, '0');
+  const hour = now.getHours();
+  const hours = String(hour).padStart(2, '0');
   const minutes = String(now.getMinutes()).padStart(2, '0');
   const day = copy.days[now.getDay()] ?? '';
 
   const stamp = element('time', 'consulted__time', `${hours}:${minutes}`);
   stamp.dateTime = `${hours}:${minutes}`;
-  const [before, rest] = copy.consulted.split('{time}');
+  const template = hour === 1 ? copy.consultedSingular : copy.consulted;
+  const [before, rest] = template.split('{time}');
   const [between, after] = (rest ?? '').split('{day}');
 
   const line = element('p', 'consulted');
@@ -36,6 +45,71 @@ function createConsultationLine(now: Date): HTMLParagraphElement {
   );
   line.append(document.createTextNode(`${between ?? ''}${day}${after ?? ''}`));
   return line;
+}
+
+function sameShelf(a: ShelfCoordinate, b: ShelfCoordinate): boolean {
+  return a.hexagon === b.hexagon && a.wall === b.wall && a.shelf === b.shelf;
+}
+
+/**
+ * Ephemeral provenance slip: shown on the verso only when the reader arrived
+ * directly from an adjacent volume (same family, crossing, or shared physical
+ * shelf). Holds no persistent history and vanishes on direct entry or wall visits.
+ */
+function createRemissionSlip(
+  book: Book,
+  coordinate: Coordinate,
+  previousBookId: string | null,
+): HTMLDivElement | null {
+  if (previousBookId === null || previousBookId === book.id) return null;
+  const previous = findBook(previousBookId);
+  if (!previous) return null;
+
+  const neighborEdge = previous.neighbors.find((edge) => edge.targetBookId === book.id);
+  if (neighborEdge) {
+    const slip = element('div', 'book__remission book__remission--family');
+    slip.append(
+      element(
+        'p',
+        'book__remission-note',
+        fill(copy.remissionFamily, { title: previous.title, difference: neighborEdge.difference }),
+      ),
+    );
+    return slip;
+  }
+
+  const crossingEdge = (previous.crossings ?? []).find((edge) => edge.targetBookId === book.id);
+  if (crossingEdge) {
+    const slip = element('div', 'book__remission book__remission--crossing');
+    slip.append(
+      element(
+        'p',
+        'book__remission-note',
+        fill(copy.remissionCrossing, { title: previous.title, difference: crossingEdge.difference }),
+      ),
+    );
+    const back = link(`#book=${previous.id}`, 'book__remission-back');
+    back.append(
+      glyph('backlink__arrow', '←'),
+      document.createTextNode(fill(copy.remissionReturn, { title: previous.title })),
+    );
+    slip.append(back);
+    return slip;
+  }
+
+  if (sameShelf(shelfOf(coordinateFor(previous.id)), shelfOf(coordinate))) {
+    const slip = element('div', 'book__remission book__remission--shelf');
+    slip.append(
+      element(
+        'p',
+        'book__remission-note',
+        fill(copy.remissionShelf, { title: previous.title }),
+      ),
+    );
+    return slip;
+  }
+
+  return null;
 }
 
 function createPassage(book: Book): HTMLDivElement {
@@ -127,8 +201,10 @@ export function createBookView(bookId: string, address: Coordinate | null, previ
     element('p', 'found', copy.found),
     createShelfLocator(coordinate),
     createConsultationLine(new Date()),
-    createBookVisual(book),
   );
+  const remission = createRemissionSlip(book, coordinate, previousBookId);
+  if (remission) verso.append(remission);
+  verso.append(createBookVisual(book));
 
   const gutter = element('div', 'spread__gutter');
   gutter.setAttribute('aria-hidden', 'true');
@@ -148,11 +224,11 @@ export function createBookView(bookId: string, address: Coordinate | null, previ
     createPrintHead(coordinate),
     createBackLink(),
     recto,
-    createNearbyVolumes(book, previousBookId),
     verso,
     gutter,
     shelfGutter,
     createEmbeddedShelf(shelfOf(coordinate), book.id),
+    createNearbyVolumes(book, previousBookId),
     createShelfWalk(coordinate),
     createBookActions(book),
   );

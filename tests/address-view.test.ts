@@ -43,6 +43,15 @@ describe('an address with nothing legible at it', () => {
     expect(view.element.querySelector('button')).toBeNull();
     expect(view.element.textContent).toContain(copy.pageOf);
   });
+
+  it('binds coordinate field names to their values with non-breaking spaces and avoids leading dots', () => {
+    const view = mount();
+    const fields = [...view.element.querySelectorAll('.coordinate__field')];
+    expect(fields).toHaveLength(4);
+    expect(fields[0]?.textContent).toBe(`Hexagon\u00a0${illegible.hexagon}\u00a0·`);
+    expect(fields[3]?.textContent).toBe(`Volume\u00a0${String(illegible.volume)}`);
+    expect(view.element.textContent).toContain('WALK THIS SHELF');
+  });
 });
 
 describe('the unreadable page', () => {
