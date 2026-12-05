@@ -49,9 +49,15 @@ export function createShelfAddressHeading(
 ): HTMLHeadingElement {
   const heading = element(tag, 'shelf__address');
   if (tabIndex !== undefined) heading.tabIndex = tabIndex;
-  for (const [index, field] of shelfFields(shelf).entries()) {
-    if (index > 0) heading.append(element('span', 'coordinate__separator', ' · '));
-    heading.append(element('span', 'coordinate__field', `${field.name}\u00a0${field.value}`));
+  const fields = shelfFields(shelf);
+  for (const [index, field] of fields.entries()) {
+    const item = element('span', 'coordinate__field', `${field.name}\u00a0${field.value}`);
+    if (index < fields.length - 1) {
+      item.append(element('span', 'coordinate__separator', '\u00a0·'));
+      heading.append(item, document.createTextNode(' '));
+    } else {
+      heading.append(item);
+    }
   }
   return heading;
 }

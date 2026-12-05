@@ -48,6 +48,15 @@ describe('a shelf with one volume on it', () => {
     const view = createShelfView(shelf);
     expect(view.element.textContent).toContain('One of them can be read.');
   });
+
+  it('keeps middle-dot separators glued to the preceding coordinate field', () => {
+    const view = createShelfView(shelf);
+    const fields = [...view.element.querySelectorAll('.shelf__address .coordinate__field')];
+    expect(fields).toHaveLength(3);
+    expect(fields[0]?.textContent).toBe(`Hexagon\u00a0${shelf.hexagon}\u00a0·`);
+    expect(fields[1]?.textContent).toBe(`Wall\u00a0${String(shelf.wall)}\u00a0·`);
+    expect(fields[2]?.textContent).toBe(`Shelf\u00a0${String(shelf.shelf)}`);
+  });
 });
 
 describe('the shelfmarked shelf', () => {

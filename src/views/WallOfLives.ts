@@ -112,6 +112,8 @@ export function createWallOfLives(state: AppState, actions: WallActions): ViewHa
   let focusBookId: string | undefined;
   /** The first card the latest deal added to the wall, where show-all hands focus. */
   let firstAddedCard: HTMLAnchorElement | undefined;
+  let renderedSelection: AppState['wallSelection'] | null = null;
+  let renderedSeed: bigint | null = null;
 
   function bookIdFrom(node: EventTarget | null): string | undefined {
     if (!(node instanceof Element)) return undefined;
@@ -183,8 +185,23 @@ export function createWallOfLives(state: AppState, actions: WallActions): ViewHa
     focusBookId = undefined;
 
     const books = wallBooks(next.wallSelection, next.wallSeed);
-    const before = new Set(cardsOf(grid).map((card) => card.getAttribute('href')));
-    grid.replaceChildren(...books.map((book, cardIndex) => createBookCard(book, cardIndex)));
+    const existingCards = cardsOf(grid);
+    const before = new Set(existingCards.map((card) => card.getAttribute('href')));
+    const expandingToAll =
+      next.wallSelection === 'all' &&
+      renderedSeed === next.wallSeed &&
+      (renderedSelection === 'first' || renderedSelection === 'second') &&
+      existingCards.length > 0;
+
+    if (expandingToAll) {
+      const added = books.filter((book) => !before.has(`#book=${book.id}`));
+      const startIndex = existingCards.length;
+      grid.append(...added.map((book, offset) => createBookCard(book, startIndex + offset)));
+    } else {
+      grid.replaceChildren(...books.map((book, cardIndex) => createBookCard(book, cardIndex)));
+    }
+    renderedSelection = next.wallSelection;
+    renderedSeed = next.wallSeed;
     firstAddedCard = cardsOf(grid).find((card) => !before.has(card.getAttribute('href')));
     locate();
 

@@ -11,12 +11,22 @@ import { prefersReducedMotion } from './motion';
 const REVEAL_SELECTOR =
   '.wall__cell, .nearby__item, .shelf__item, .aftertaste, .book__actions, .shelfwalk, .masthead__scale-item';
 
+const REVEAL_MARGIN_PX = 40;
+
 let observer: IntersectionObserver | null | undefined;
 const observed = new WeakSet<Element>();
 
 function reveal(element: Element): void {
   element.classList.add('is-in');
   observer?.unobserve(element);
+}
+
+function isInOrAboveViewport(element: Element): boolean {
+  const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+  if (viewportHeight <= 0) return false;
+  const rect = element.getBoundingClientRect();
+  if (rect.width === 0 && rect.height === 0) return false;
+  return rect.top < viewportHeight + REVEAL_MARGIN_PX;
 }
 
 function getObserver(): IntersectionObserver | null {
@@ -31,20 +41,23 @@ function getObserver(): IntersectionObserver | null {
         if (entry.isIntersecting) reveal(entry.target);
       }
     },
-    { rootMargin: '0px 0px -6% 0px', threshold: 0.1 },
+    { rootMargin: `0px 0px ${String(REVEAL_MARGIN_PX)}px 0px`, threshold: 0.01 },
   );
   return observer;
 }
 
-/** Watch freshly rendered targets; without intersection support, show them at once. */
+/** Watch freshly rendered targets; anything already in view (or without IO) shows at once. */
 export function refreshReveals(scope: ParentNode): void {
   const io = getObserver();
   const targets = scope.querySelectorAll(REVEAL_SELECTOR);
   for (const target of targets) {
     if (observed.has(target)) continue;
     observed.add(target);
-    if (io) io.observe(target);
-    else target.classList.add('is-in');
+    if (!io || isInOrAboveViewport(target)) {
+      target.classList.add('is-in');
+    } else {
+      io.observe(target);
+    }
   }
 }
 

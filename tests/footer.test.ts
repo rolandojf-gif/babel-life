@@ -87,6 +87,8 @@ describe('the homage line', () => {
       expect(footer?.textContent).not.toContain(FORMER_ATTRIBUTION[edition]);
       // The notes keep their place after the copyright.
       expect(homage?.nextElementSibling?.nextElementSibling?.tagName).toBe('DETAILS');
+      expect(footer?.querySelector('.support__link')?.textContent).toBe(copyFor(edition).supportLabel);
+      expect(footer?.querySelector('.support__link')?.textContent).not.toContain('☕');
 
       document.body.replaceChildren();
       vi.restoreAllMocks();

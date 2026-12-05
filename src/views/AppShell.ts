@@ -64,7 +64,7 @@ export function mountAppShell(
   const supportLink = link(
     'https://buymeacoffee.com/rolandofernandez',
     'support__link',
-    `☕ ${copy.supportLabel}`,
+    copy.supportLabel,
   );
   supportLink.target = '_blank';
   supportLink.rel = 'noopener noreferrer';

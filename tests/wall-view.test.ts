@@ -78,17 +78,26 @@ describe('the wall', () => {
   });
 
   it('opens out to all twenty-seven without moving a card', () => {
-    const view = mount();
-    const opening = dealt(view);
-    view.update(state('second'));
-    const stranger = dealt(view);
+    const fromFirst = mount();
+    const opening = dealt(fromFirst);
+    fromFirst.update(state('all'));
+    const everythingFromFirst = dealt(fromFirst);
+    expect(everythingFromFirst).toHaveLength(27);
+    expect(everythingFromFirst.slice(0, 12)).toEqual(opening);
+    expect(everythingFromFirst.slice(12)).toEqual(
+      wallBooks('second', SEED).map((book) => `#book=${book.id}`),
+    );
+    expect(fromFirst.element.textContent).toContain('All twenty-seven books.');
 
-    view.update(state('all'));
-    const everything = dealt(view);
-    expect(everything).toHaveLength(27);
-    expect(everything.slice(0, 12)).toEqual(opening);
-    expect(everything.slice(12)).toEqual(stranger);
-    expect(view.element.textContent).toContain('All twenty-seven books.');
+    const fromSecond = mount();
+    fromSecond.update(state('second'));
+    const stranger = dealt(fromSecond);
+    fromSecond.update(state('all'));
+    const everythingFromSecond = dealt(fromSecond);
+    expect(everythingFromSecond).toHaveLength(27);
+    expect(everythingFromSecond.slice(0, 15)).toEqual(stranger);
+    expect(everythingFromSecond.slice(15)).toEqual(opening);
+    expect(fromSecond.element.textContent).toContain('All twenty-seven books.');
   });
 
   it('deals the same wall for a visit, however often it is redrawn', () => {
@@ -141,14 +150,16 @@ describe('the wall', () => {
     fromFirst.focus('wallAppended');
     expect(document.activeElement).toBe(fromFirst.element.querySelectorAll('a.card')[12]);
 
-    // From the stranger deal, the twelve arrive before the fifteen on screen.
+    // From the stranger deal, the twelve arrive after the fifteen on screen so
+    // the visitor's reading position is preserved without jumping back to cards[0].
     const fromSecond = mount();
     fromSecond.update(state('second'));
     fromSecond.update(state('all'));
     fromSecond.focus('wallAppended');
     const cards = fromSecond.element.querySelectorAll('a.card');
-    expect(document.activeElement).toBe(cards[0]);
-    expect(cards[0]?.getAttribute('href')).toBe(`#book=${wallBooks('first', SEED)[0]!.id}`);
+    expect(document.activeElement).toBe(cards[15]);
+    expect(document.activeElement).not.toBe(cards[0]);
+    expect(cards[15]?.getAttribute('href')).toBe(`#book=${wallBooks('first', SEED)[0]!.id}`);
   });
 
   it('still focuses the first card when the stranger grid replaces the wall', () => {
