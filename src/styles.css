@@ -3093,7 +3093,40 @@ body::before {
   to { opacity: 1; transform: none; }
 }
 
+/* The quiet room ------------------------------------------------------------
+   For machines that cannot keep pace (see quiet.ts). The room keeps its paper,
+   lamp, vignette, charcoal and shadows; only what moves on its own or blurs
+   on the way in goes still. */
+:root[data-atmosphere='quiet'] .dust {
+  display: none;
+}
+
+:root[data-atmosphere='quiet'] .page::after {
+  content: none;
+}
+
+:root[data-atmosphere='quiet'] .consulted__candle path,
+:root[data-atmosphere='quiet'] .masthead__heading,
+:root[data-atmosphere='quiet'] .masthead__scale-value,
+:root[data-atmosphere='quiet'] [data-book-entrance] .book__title,
+:root[data-atmosphere='quiet'] .book--spread .passage > p {
+  animation: none;
+}
+
+:root[data-atmosphere='quiet'] .book--spread .aftertaste,
+:root[data-atmosphere='quiet'] .nearby--cinematic .nearby__item {
+  filter: none;
+}
+
+:root[data-atmosphere='quiet'] :is(.library-index__spine, .library-index__leader, .library-index__locator, .library-index__ladder) {
+  transition: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .dust {
+    display: none;
+  }
+
   *,
   *::before,
   *::after {
