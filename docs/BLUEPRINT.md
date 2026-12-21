@@ -103,6 +103,8 @@ Every book, root and nearby alike, carries a drawn motif: on its Wall card if it
 
 ### Atmosphere (`atmosphere.ts`, `motion.ts`)
 A reading-room atmosphere is layered over the page and is **entirely decorative**: a fixed lamp glow and vignette, ten drifting motes of dust, scroll-driven reveals, and a slow pointer tilt with a travelling sheen on the wall cards. Every one of them is skipped under `prefers-reduced-motion`, and the tilt is skipped on touch pointers. Content is fully legible with or without any of it.
+*   **The room never costs the reading.** A layer that covers the whole viewport uses neither blend modes nor filters, and nothing that loops may repaint the page.
+*   **The quiet room (`quiet.ts`).** A machine that cannot keep pace, judged by its own frames (or by very little declared memory) and never by its model, keeps the paper, lamp, charcoal and shadows and loses only decorative movement. The decision is neither stored nor sent.
 
 ### The Unreadable Volumes (`pages.ts`, `AddressView.ts`)
 At an address holding nothing this edition can print, the visitor is not told the shelf is empty. **The volume opens directly on an excerpt of its page**; there is no control to press and nothing to ask for.

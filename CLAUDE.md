@@ -106,6 +106,11 @@ Están en la sección 3 del Blueprint. Las que más se rompen sin querer:
 - **Regla de la sanguina** (`--sanguine`, mapa por libro en `ACCENTS` de `illustrations.ts`, sin tocar catálogos; test en `tests/accents.test.ts`): en la raíz marca su **punto de contingencia**, dónde podría cambiar la vida; en el cercano marca **lo que cambió**. Nunca repite en la raíz el trazo de uno de sus cercanos. Un cercano sin sanguina es deliberado cuando cambia todo o cuando el dibujo muestra lo que se mantiene.
 - **No se tiñen todos los motivos:** él lo planteó y aceptó que sería adorno. El color tiene que significar algo.
 
+## Atmósfera
+
+- **La sala nunca cuesta la lectura.** Una capa que cubre toda la pantalla no usa modos de fusión ni filtros, y nada en bucle repinta la página.
+- **La sala en silencio** (`src/views/quiet.ts`): el equipo que no da el ritmo, juzgado por sus propios fotogramas (o por muy poca memoria declarada) y nunca por su modelo, conserva papel, lámpara, carboncillo y sombras, y pierde solo movimiento decorativo. La decisión no se guarda ni se envía.
+
 ## Descartado por él
 
 No lo propongas de nuevo salvo que lo saque él:
