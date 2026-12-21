@@ -1,4 +1,5 @@
 import { prefersReducedMotion } from './motion';
+import { isQuiet, watchPace } from './quiet';
 
 /**
  * The reading-room atmosphere: lamp glow, drifting dust, scroll-driven reveals,
@@ -67,6 +68,7 @@ function initTilt(): void {
   if (prefersReducedMotion()) return;
 
   document.addEventListener('pointermove', (event) => {
+    if (isQuiet()) return;
     if (!(event.target instanceof Element)) return;
     const card = event.target.closest('a.card');
     if (!(card instanceof HTMLElement)) return;
@@ -105,6 +107,7 @@ export function initAtmosphere(shell: HTMLElement): void {
   if (documentElement.classList.contains('js-cinematic')) return;
   documentElement.classList.add('js-cinematic');
   if (prefersReducedMotion()) return;
+  watchPace();
 
   shell.prepend(layer('lamp'), layer('vignette'));
 

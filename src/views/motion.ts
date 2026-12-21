@@ -1,3 +1,5 @@
+import { isQuiet } from './quiet';
+
 /** Missing preference support is treated conservatively: content stays immediate. */
 export function prefersReducedMotion(): boolean {
   return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? true;
@@ -92,7 +94,7 @@ export function createViewTransition(main: HTMLElement): (update: () => void, an
     active = undefined;
     main.removeAttribute('data-view-transition');
 
-    if (!animate || prefersReducedMotion() || !document.startViewTransition || document.hidden) {
+    if (!animate || isQuiet() || prefersReducedMotion() || !document.startViewTransition || document.hidden) {
       update();
       return;
     }
